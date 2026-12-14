@@ -1,5 +1,5 @@
 {
- "maj": "14/12/2026 12:51",
+ "maj": "14/12/2026 19:22",
  "semaines": [
   {
    "sem": 0,
@@ -36,8 +36,8 @@
  ],
  "charge": {
   "s7": 289,
-  "s28": 444,
-  "ratio": 0.65
+  "s28": 405,
+  "ratio": 0.71
  },
  "vo2max": 48.0,
  "activites": [
@@ -123,5 +123,5 @@
   "sommeil": "7:59",
   "sommeil_score": 88
  },
- "lecture": "Semaine passée : 21,3 km et 474 m D+ pour 27 km et 600 m visés. La séance de côtes du vendredi 11/12 n'a pas été faite, et elle ne se rattrape pas.\nLa sortie du 13/12 est la séance de référence : 14,2 km à 5:56/km, FC 145 de moyenne à la ceinture, pic à 153. Mais l'allure est passée de 5:24/km sur les 30 premières minutes à 6:40/km sur les 30 dernières, à FC quasi constante : 24 % d'allure perdue. Ce n'était pas une sortie d'endurance, c'était du tempo.\nCharge et récupération correctes au 14/12 : VFC 41 ms en zone équilibrée, Body Battery 67, FC de repos 52 contre 49 de moyenne.\nObjectif de la semaine : tenir 35 km sans forcer et arriver frais au test de seuil du vendredi 18/12, qui donnera les vraies zones."
+ "lecture": "Lundi 14/12 : renforcement fait (circuit Fondations, 20 min) — la semaine 3 du bloc genou s'ouvre aujourd'hui. Charge 7 j encore tirée par la sortie longue du 13/12 ; VFC 41 ms (équilibrée), Body Battery 67, FC repos 52. Rien ne s'oppose au footing de mardi ni à l'ajout facile de mercredi. Toute la semaine est construite pour une seule chose : le test de seuil de vendredi 18/12 sur jambes fraîches."
 }
