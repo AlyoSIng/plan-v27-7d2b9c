@@ -280,6 +280,7 @@ var FENETRES=[["B", "2027-01-24"], ["C", "2027-04-11"], ["D", "2027-06-13"], ["E
 var SEM=3;var AUJ='2026-12-14';var LUNDI='2026-12-14';var BOT='EdifioBot';
 
 var S={},DATA=null,DG=null;
+var META=['Cadre','Format','Quand consulter','Matériel','Progression','Règle'];
 function L(){try{S=JSON.parse(localStorage.getItem('ventoux')||'{}')}catch(e){S={}}
  S.moves=S.moves||{};S.done=S.done||{};S.ex=S.ex||{}}
 function SV(){localStorage.setItem('ventoux',JSON.stringify(S))}
@@ -325,6 +326,7 @@ function prog(){var b=blocActif(),h='<div class="prog">Programme du jour : bloc 
  ['A',b].forEach(function(k){var bl=BLOCS[k];if(!bl)return;
   h+='<div class="prog" style="color:#4c9be8;font-weight:600">'+bl.titre+'</div>';
   bl.ex.forEach(function(e,i){var key=AUJ+'-'+k+i,on=!!S.ex[key];
+   if(META.indexOf(e.nom)>=0){h+='<div class="ex"><div class="exn">'+e.nom+'</div><div class="dose">'+e.dose+'</div><div class="exe">'+e.exe+'</div></div>';return}
    h+='<label class="chk'+(on?' done':'')+'"><input type="checkbox" '+(on?'checked':'')
     +' onchange="coche(\''+key+'\',this)"><span><span class="exn">'+e.nom+'</span>'
     +'<div class="dose'+(e.dose.indexOf('SEMAINE')>=0?' alerte':'')+'">'+e.dose+'</div>'
