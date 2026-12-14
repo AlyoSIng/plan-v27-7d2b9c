@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Plan Ventoux 2027</title>
+<meta name="theme-color" content="#12314f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ventoux 2027">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#0f1621;--card:#17202e;--line:#263449;--txt:#e7edf5;--mut:#9fb0c6;--acc:#4c9be8;
+--ok:#2e7d4f;--att:#8a6d1f;--off:#6b2f2f;--red:#e05c4b}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:78px}
+header{position:sticky;top:0;z-index:9;background:linear-gradient(180deg,#12314f,#0f1621);
+padding:env(safe-area-inset-top) 14px 10px;border-bottom:1px solid var(--line)}
+h1{font-size:17px;margin:10px 0 2px}
+header .sub{font-size:12px;color:var(--mut)}
+main{padding:12px 12px 20px;max-width:900px;margin:0 auto}
+section{display:none} section.on{display:block}
+h2{font-size:15px;color:var(--acc);margin:18px 0 8px;text-transform:uppercase;letter-spacing:.5px}
+.sem,.sec{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;overflow:hidden}
+summary{cursor:pointer;padding:12px 14px;font-size:14px;list-style:none;display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"▾";margin-left:auto;color:var(--mut)}
+details[open]>summary::after{content:"▴"}
+.ph{font-size:11px;color:var(--mut);background:#0f1621;border:1px solid var(--line);border-radius:20px;padding:1px 8px}
+.cible{font-size:11px;color:var(--mut)}
+.jour{border-top:1px solid var(--line);padding:10px 14px}
+.jn{font-size:12px;color:var(--mut);display:flex;gap:8px}
+.jd{color:#60708a}
+.jt{margin-top:3px;font-size:14px}
+.jt.repos{color:var(--mut)}
+.jour.today{background:#13283f;border-left:3px solid var(--acc)}
+.jour.test .jt{color:#ffd37a;font-weight:600}
+.jour.course .jt{color:#ff9d8a;font-weight:600}
+.jour.rate .jt{color:#ff8e8e}
+.jour.fait .jt{color:#7fd4a0}
+.note{border-top:1px solid var(--line);padding:10px 14px;font-size:13px;color:var(--mut);background:#131b27}
+.note b{color:var(--txt)}
+.kv{border-top:1px solid var(--line);padding:10px 14px}
+.k{font-size:12px;color:var(--acc);font-weight:600}
+.v{font-size:14px;margin-top:2px}
+.ex{border-top:1px solid var(--line);padding:10px 14px}
+.exn{font-weight:600;font-size:14px}
+.dose{font-size:13px;color:#ffd37a;margin:2px 0}
+.dose.alerte{color:var(--red);font-weight:600}
+.exe{font-size:13px}
+.pq{font-size:12px;color:var(--mut);margin-top:4px;font-style:italic}
+.course{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0}
+.course.ok{border-left-color:var(--ok)} .course.att{border-left-color:#c9a227} .course.off{border-left-color:var(--off);opacity:.6}
+.cd{font-size:12px;color:var(--mut)} .cn{font-weight:600;margin:2px 0}
+.cm{font-size:12px;color:var(--mut)} .ci{font-size:13px;margin-top:6px} .cr{font-size:12px;color:var(--mut);margin-top:4px}
+table.z{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:13px}
+table.z th{background:#12314f;text-align:left;padding:8px;font-size:12px}
+table.z td{padding:9px 8px;border-top:1px solid var(--line);vertical-align:top}
+table.z tr.z2{background:#14301f}
+.zn{font-size:11px;color:var(--mut)} .zp{font-size:11px;color:var(--mut)}
+.fc{white-space:nowrap;font-weight:600}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:10px 0}
+.box h3{margin:0 0 6px;font-size:14px;color:var(--acc)}
+.box p{margin:6px 0;font-size:13px}
+input[type=number]{background:#0f1621;border:1px solid var(--acc);color:var(--txt);font-size:22px;
+width:110px;padding:8px;border-radius:10px;text-align:center}
+.warn{border-left:4px solid var(--red)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#101826;border-top:1px solid var(--line);
+padding-bottom:env(safe-area-inset-bottom);z-index:10}
+nav button{flex:1;background:none;border:0;color:var(--mut);font-size:10.5px;padding:9px 2px 10px;cursor:pointer}
+nav button b{display:block;font-size:17px;line-height:1.1}
+nav button.on{color:var(--acc)}
+footer{color:#60708a;font-size:11px;text-align:center;padding:16px 10px}
+</style></head><body>
+<header><h1>Semi du Mont-Ventoux — 4 juillet 2027</h1>
+<div class="sub">21,6 km · 1 610 m D+ · mis à jour le 14/12/2026</div></header>
+<main>
+
+<section id="semaine" class="on">
+  <h2>Semaine en cours — S3</h2>
+  <details class="sem" id="s3" open>
+<summary><b>S3</b> · 14/12 → 20/12<span class="ph">1 · Fondations</span><span class="cible">35 km · 700 m D+</span></summary>
+<div class="jour today"><div class="jn">Lundi<span class="jd">14/12</span></div><div class="jt renfo">LUNDI 14/12 ou MARDI 15/12, 2 × 20 min, et PAS après mercredi : squats, fentes, step-ups, gainage ventral et latéral, chaise. Mollets en montée sur pointes seulement — aucune descente lente excentrique avant le test de vendredi</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">15/12</span></div><div class="jt seance">MARDI 15/12 : footing 40 min (et non 50, pour faire de la place au mercredi) en Z2 138-146 + 8×20 s vite en côte, retour en marchant. Les 20 s restent courtes et non courbaturantes : elles ne gênent pas le test de vendredi. — MERCREDI 16/12, AJOUT ACCORDÉ : 30 min TRÈS facile, FC &lt; 140, plat et terrain souple, sans lignes droites ni côte. À sauter sans discuter si le Body Battery du matin est sous 40, si la VFC sort de la fourchette 35-51 ou si le genou droit parle</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">17/12</span></div><div class="jt seance">Repos (le test de vendredi se court sur des jambes fraîches)</div></div>
+<div class="jour test"><div class="jn">Vendredi<span class="jd">18/12</span></div><div class="jt seance">TEST DE SEUIL (ceinture, c&#x27;est LA séance de la semaine) : 20 min échauffement progressif + 20 min à l&#x27;allure maximale tenable sur plat ou faux plat régulier, départ contrôlé, sans accélération finale + 10 min calme. Relève : FC moyenne des 20 min, FC max atteinte, allure. Sur piste ou bord de mer, pas en côte</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">19/12</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">20/12</span></div><div class="jt longue">Sortie longue 1h25 vallonnée FC&lt;150</div></div>
+<div class="note"><b>Note</b> TEST CLÉ du 18/12 : c&#x27;est le dernier chiffre manquant avant la phase Force &amp; seuil du 25/01. Nouvelle raison de le faire : la sortie du 13/12 a perdu 24 % d&#x27;allure à FC constante 145-148, ce qui met en doute la zone d&#x27;endurance elle-même (voir Repères). Envoie-moi la séance et je réécris toutes les zones</div>
+</details>
+  <div class="box"><h3>Les trois règles</h3>
+  <p>80 % du volume en endurance. Une séance manquée ne se rattrape pas. Le renfo du genou passe avant tout le reste.</p></div>
+  <h2>La semaine suivante</h2>
+  <details class="sem" id="s4">
+<summary><b>S4</b> · 21/12 → 27/12<span class="ph">1 · Fondations</span><span class="cible">21 km · 450 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">21/12</span></div><div class="jt renfo">1 × 20 min</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">22/12</span></div><div class="jt seance">Footing 40 min FC&lt;150</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">24/12</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">25/12</span></div><div class="jt seance">Footing 40 min + 6 lignes droites</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">26/12</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">27/12</span></div><div class="jt longue">Sortie 1h00 tranquille</div></div>
+<div class="note"><b>Note</b> Semaine allégée (Noël) : aucune intensité</div>
+</details>
+</section>
+
+<section id="calendrier"><h2>Les 32 semaines</h2><details class="sem" id="s0">
+<summary><b>S0</b> · 23/11 → 29/11<span class="ph">1 · Fondations</span><span class="cible">26 km · 550 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">23/11</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">24/11</span></div><div class="jt seance">Footing 40 min FC&lt;150</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">26/11</span></div><div class="jt seance">Repos (renfo léger possible)</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">27/11</span></div><div class="jt seance">Footing 30 min FC&lt;145 + 4 lignes droites (déverrouillage)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">28/11</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour course"><div class="jn">Dimanche<span class="jd">29/11</span></div><div class="jt longue">COURSE : L&#x27;Éguillienne, trail découverte 18 km, ≈ 490 m D+, Éguilles, dim 29/11 9h30. En ENDURANCE : FC &lt; 155, marche dans les côtes raides. C&#x27;est ta plus longue sortie depuis octobre</div></div>
+<div class="note"><b>Note</b> Inscrit (KMS). Pas un objectif chrono</div>
+</details>
+<details class="sem" id="s1">
+<summary><b>S1</b> · 30/11 → 06/12<span class="ph">1 · Fondations</span><span class="cible">28 km · 500 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">30/11</span></div><div class="jt renfo">1 × 20 min (mardi)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">01/12</span></div><div class="jt seance">Footing récup 35-40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">03/12</span></div><div class="jt seance">Repos (renfo léger possible)</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">04/12</span></div><div class="jt seance">Footing 30 min FC&lt;145 + 4 lignes droites (déverrouillage)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">05/12</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour course"><div class="jn">Dimanche<span class="jd">06/12</span></div><div class="jt longue">COURSE : Montée de Ste Anne 15,2 km, ≈ 300 m D+ (côte à 20 %), Lambesc, dim 06/12 9h30. FC &lt; 160 jusqu&#x27;au km 10, puis libre</div></div>
+<div class="note"><b>Note</b> Inscrit (KMS). Fais confirmer ton seuil lactique par la Garmin</div>
+</details>
+<details class="sem" id="s2">
+<summary><b>S2</b> · 07/12 → 13/12<span class="ph">1 · Fondations</span><span class="cible">27 km · 600 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">07/12</span></div><div class="jt renfo">MERCREDI 09/12, circuit 40-45 min, 3 tours, récup 60-90 s : fentes marchées 2×12 par jambe · step-ups sur banc hauteur genou 2×10 par jambe · squats bulgares 2×8 par jambe · mollets debout sur une marche 3×15 en amplitude complète MAIS SANS descente lente excentrique (elle courbature 48-72 h, et tu cours des côtes vendredi) · gainage ventral 3×45 s · latéral 3×30 s par côté · chaise contre le mur 2×45 s</div></div>
+<div class="jour fait"><div class="jn">Mardi / Mercredi<span class="jd">08/12</span></div><div class="jt seance">FAIT mardi 08/12 : 7,14 km en 45:06, 6:19/km, FC moyenne 141, 2 °C, boucle Mazargues-Baumettes. Consigne tenue (FC &lt; 145), aucune intensité. Reste à me dire si ces 141 viennent de la CEINTURE ou du poignet : c&#x27;est toute la différence</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">10/12</span></div><div class="jt repos">Repos</div></div>
+<div class="jour rate"><div class="jn">Vendredi<span class="jd">11/12</span></div><div class="jt seance">NON FAITE (aucune séance au Garmin le 11/12). Elle n&#x27;est pas rattrapée : la semaine se termine à 21,3 km / 474 m D+ pour 27 km / 600 m visés, et c&#x27;est accepté. On protège le test de vendredi 18/12</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">12/12</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour fait"><div class="jn">Dimanche<span class="jd">13/12</span></div><div class="jt longue">FAIT dimanche 13/12 : 14,2 km / 279 m D+ en 1h24:13, 5:56/km, FC moyenne 145, FC MAX 153 À LA CEINTURE, jamais 155. Consigne FC&lt;150 tenue (2 min 52 au-dessus de 150 sur 1h24). Mais l&#x27;allure chute de 5:24/km sur la 1re demi-heure à 6:40/km sur la dernière, à dénivelé égal (116 puis 108 m) et à FC quasi constante</div></div>
+<div class="note"><b>Note</b> Semaine de reprise après Ste Anne. Bilan réel : 2 séances, 21,3 km, 474 m D+ (mardi 7,1 + dimanche 14,2), vendredi sauté. Acquis de la semaine : la ceinture est confirmée par le fichier FIT, et la zone d&#x27;endurance a enfin une mesure propre. Manque toujours UN chiffre : la FC de seuil</div>
+</details>
+<details class="sem" id="s3" open>
+<summary><b>S3</b> · 14/12 → 20/12<span class="ph">1 · Fondations</span><span class="cible">35 km · 700 m D+</span></summary>
+<div class="jour today"><div class="jn">Lundi<span class="jd">14/12</span></div><div class="jt renfo">LUNDI 14/12 ou MARDI 15/12, 2 × 20 min, et PAS après mercredi : squats, fentes, step-ups, gainage ventral et latéral, chaise. Mollets en montée sur pointes seulement — aucune descente lente excentrique avant le test de vendredi</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">15/12</span></div><div class="jt seance">MARDI 15/12 : footing 40 min (et non 50, pour faire de la place au mercredi) en Z2 138-146 + 8×20 s vite en côte, retour en marchant. Les 20 s restent courtes et non courbaturantes : elles ne gênent pas le test de vendredi. — MERCREDI 16/12, AJOUT ACCORDÉ : 30 min TRÈS facile, FC &lt; 140, plat et terrain souple, sans lignes droites ni côte. À sauter sans discuter si le Body Battery du matin est sous 40, si la VFC sort de la fourchette 35-51 ou si le genou droit parle</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">17/12</span></div><div class="jt seance">Repos (le test de vendredi se court sur des jambes fraîches)</div></div>
+<div class="jour test"><div class="jn">Vendredi<span class="jd">18/12</span></div><div class="jt seance">TEST DE SEUIL (ceinture, c&#x27;est LA séance de la semaine) : 20 min échauffement progressif + 20 min à l&#x27;allure maximale tenable sur plat ou faux plat régulier, départ contrôlé, sans accélération finale + 10 min calme. Relève : FC moyenne des 20 min, FC max atteinte, allure. Sur piste ou bord de mer, pas en côte</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">19/12</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">20/12</span></div><div class="jt longue">Sortie longue 1h25 vallonnée FC&lt;150</div></div>
+<div class="note"><b>Note</b> TEST CLÉ du 18/12 : c&#x27;est le dernier chiffre manquant avant la phase Force &amp; seuil du 25/01. Nouvelle raison de le faire : la sortie du 13/12 a perdu 24 % d&#x27;allure à FC constante 145-148, ce qui met en doute la zone d&#x27;endurance elle-même (voir Repères). Envoie-moi la séance et je réécris toutes les zones</div>
+</details>
+<details class="sem" id="s4">
+<summary><b>S4</b> · 21/12 → 27/12<span class="ph">1 · Fondations</span><span class="cible">21 km · 450 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">21/12</span></div><div class="jt renfo">1 × 20 min</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">22/12</span></div><div class="jt seance">Footing 40 min FC&lt;150</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">24/12</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">25/12</span></div><div class="jt seance">Footing 40 min + 6 lignes droites</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">26/12</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">27/12</span></div><div class="jt longue">Sortie 1h00 tranquille</div></div>
+<div class="note"><b>Note</b> Semaine allégée (Noël) : aucune intensité</div>
+</details>
+<details class="sem" id="s5">
+<summary><b>S5</b> · 28/12 → 03/01<span class="ph">1 · Fondations</span><span class="cible">30 km · 750 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">28/12</span></div><div class="jt renfo">2 × 20 min : mollets (montées sur pointes + descentes lentes), squats, fentes, step-ups, gainage</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">29/12</span></div><div class="jt seance">Footing 50 min FC&lt;150 + 8×20 s vite en côte (retour en marchant)</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">31/12</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">01/01</span></div><div class="jt seance">Côtes courtes : 20 min échauffement + 8×45 s en côte 6-8 % (retour trottiné) + 10 min calme</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">02/01</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">03/01</span></div><div class="jt longue">Sortie longue 1h30 vallonnée FC&lt;150</div></div>
+</details>
+<details class="sem" id="s6">
+<summary><b>S6</b> · 04/01 → 10/01<span class="ph">1 · Fondations</span><span class="cible">32 km · 800 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">04/01</span></div><div class="jt renfo">2 × 20 min : mollets (montées sur pointes + descentes lentes), squats, fentes, step-ups, gainage</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">05/01</span></div><div class="jt seance">Footing 50 min FC&lt;150 + 10×20 s vite en côte (retour en marchant)</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">07/01</span></div><div class="jt seance">Footing récup 40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">08/01</span></div><div class="jt seance">Côtes courtes : 20 min échauffement + 9×45 s en côte 6-8 % (retour trottiné) + 10 min calme</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">09/01</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">10/01</span></div><div class="jt longue">Sortie longue 1h30 vallonnée FC&lt;150</div></div>
+<div class="note"><b>Note</b> Passage à 4 séances</div>
+</details>
+<details class="sem" id="s7">
+<summary><b>S7</b> · 11/01 → 17/01<span class="ph">1 · Fondations</span><span class="cible">35 km · 900 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">11/01</span></div><div class="jt renfo">2 × 20 min : mollets (montées sur pointes + descentes lentes), squats, fentes, step-ups, gainage</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">12/01</span></div><div class="jt seance">Footing 50 min FC&lt;150 + 10×20 s vite en côte (retour en marchant)</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">14/01</span></div><div class="jt seance">Footing récup 40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">15/01</span></div><div class="jt seance">Côtes courtes : 20 min échauffement + 10×45 s en côte 6-8 % (retour trottiné) + 10 min calme</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">16/01</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">17/01</span></div><div class="jt longue">Sortie longue 1h40 vallonnée FC&lt;150</div></div>
+</details>
+<details class="sem" id="s8">
+<summary><b>S8</b> · 18/01 → 24/01<span class="ph">1 · Fondations</span><span class="cible">26 km · 600 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">18/01</span></div><div class="jt renfo">1 × 20 min</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">19/01</span></div><div class="jt seance">Footing 45 min FC&lt;150</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">21/01</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">22/01</span></div><div class="jt seance">Côtes courtes 6×45 s</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">23/01</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">24/01</span></div><div class="jt longue">Sortie 1h10 tranquille</div></div>
+<div class="note"><b>Note</b> Semaine allégée</div>
+</details>
+<details class="sem" id="s9">
+<summary><b>S9</b> · 25/01 → 31/01<span class="ph">2 · Force &amp; seuil</span><span class="cible">36 km · 900 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">25/01</span></div><div class="jt renfo">2 × 20 min : mollets (montées sur pointes + descentes lentes), squats, fentes, step-ups, gainage</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">26/01</span></div><div class="jt seance">Seuil : 20 min échauffement + 3×8 min (FC 163-172), récup 2 min + 10 min calme</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">28/01</span></div><div class="jt seance">Footing récup 40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">29/01</span></div><div class="jt seance">Côtes longues : 20 min échauffement + 5×3 min en côte 6-8 % au seuil (FC 163-172), retour en descente</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">30/01</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">31/01</span></div><div class="jt longue">Sortie longue 1h45, 600 m D+</div></div>
+</details>
+<details class="sem" id="s10">
+<summary><b>S10</b> · 01/02 → 07/02<span class="ph">2 · Force &amp; seuil</span><span class="cible">30 km · 350 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">01/02</span></div><div class="jt renfo">1 × 20 min (lundi)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">02/02</span></div><div class="jt seance">Seuil : 20 min échauffement + 3×8 min (FC 163-172) + 10 min calme</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">04/02</span></div><div class="jt seance">Repos (renfo léger possible)</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">05/02</span></div><div class="jt seance">Footing 30 min FC&lt;145 + 4 lignes droites (déverrouillage)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">06/02</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour course"><div class="jn">Dimanche<span class="jd">07/02</span></div><div class="jt longue">COURSE : 10 km de Gémenos, route plate, dim 07/02 9h30. Ton objectif : 42 min (4:12/km). Repère réaliste recalé sur Ste Anne : 49-51 min, départ à 5:05/km sans accélérer avant le km 5</div></div>
+<div class="note"><b>Note</b> Course de préparation n°1 (route). Inscription KMS à faire</div>
+</details>
+<details class="sem" id="s11">
+<summary><b>S11</b> · 08/02 → 14/02<span class="ph">2 · Force &amp; seuil</span><span class="cible">41 km · 1100 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">08/02</span></div><div class="jt renfo">2 × 20 min : mollets (montées sur pointes + descentes lentes), squats, fentes, step-ups, gainage</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">09/02</span></div><div class="jt seance">Seuil : 20 min échauffement + 3×10 min, récup 90 s + 10 min calme</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">11/02</span></div><div class="jt seance">Footing récup 40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">12/02</span></div><div class="jt seance">Côtes longues : 20 min échauffement + 7×3 min en côte 6-8 % au seuil (FC 163-172), retour en descente</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">13/02</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">14/02</span></div><div class="jt longue">Sortie longue 1h50, 800 m D+, dont 2 montées continues de 15 min</div></div>
+</details>
+<details class="sem" id="s12">
+<summary><b>S12</b> · 15/02 → 21/02<span class="ph">2 · Force &amp; seuil</span><span class="cible">30 km · 750 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">15/02</span></div><div class="jt renfo">1 × 20 min</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">16/02</span></div><div class="jt seance">Footing 45 min + 6 lignes droites</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">18/02</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">19/02</span></div><div class="jt seance">Côtes 5×3 min</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">20/02</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">21/02</span></div><div class="jt longue">Sortie 1h20 vallonnée</div></div>
+<div class="note"><b>Note</b> Semaine allégée</div>
+</details>
+<details class="sem" id="s13">
+<summary><b>S13</b> · 22/02 → 28/02<span class="ph">2 · Force &amp; seuil</span><span class="cible">42 km · 1300 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">22/02</span></div><div class="jt renfo">2 × 20 min : mollets (montées sur pointes + descentes lentes), squats, fentes, step-ups, gainage</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">23/02</span></div><div class="jt seance">Seuil : 20 min échauffement + 2×12 min (FC 163-172), récup 3 min + 10 min calme</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">25/02</span></div><div class="jt seance">Footing récup 40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">26/02</span></div><div class="jt seance">Côtes longues : 20 min échauffement + 8×3 min en côte 6-8 % au seuil, retour en descente</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">27/02</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">28/02</span></div><div class="jt longue">Sortie longue 2h15, 1 000 m D+ sur sentier technique (Garlaban, Pic de Bertagne) : teste le sac, la veste, le gobelet et le petit-déjeuner d&#x27;avant-course</div></div>
+<div class="note"><b>Note</b> Dernière grosse semaine : on descend ensuite vers la course</div>
+</details>
+<details class="sem" id="s14">
+<summary><b>S14</b> · 01/03 → 07/03<span class="ph">2 · Force &amp; seuil</span><span class="cible">32 km · 1900 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">01/03</span></div><div class="jt renfo">1 × 20 min léger (lundi)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">02/03</span></div><div class="jt seance">Footing 45 min FC&lt;150 + 4×20 s vite en côte</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">04/03</span></div><div class="jt seance">Repos (renfo léger possible)</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">05/03</span></div><div class="jt seance">Footing 30 min FC&lt;145 + 4 lignes droites (déverrouillage)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">06/03</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour course"><div class="jn">Dimanche<span class="jd">07/03</span></div><div class="jt longue">COURSE : Trail de la Sainte-Baume, LA BOUCLE CUGEOISE 26,5 km, 1 700 m D+ (Pic de Bertagne, 1 042 m), Cuges-les-Pins, dim 07/03 9h00, barrière d&#x27;arrivée 15h45. En ENDURANCE : FC &lt; 160 jusqu&#x27;au ravito du km 12, marche active dès que la pente dépasse 10 %, puis FC &lt; 172 maximum. Estimation 4h00-4h30</div></div>
+<div class="note"><b>Note</b> Mini-affûtage. Matériel OBLIGATOIRE : gobelet, réserve d&#x27;eau 1 L, veste imperméable (K-Way refusé), sifflet, couverture de survie, téléphone chargé. 2 ravitos (km 12,1 et km 21,6)</div>
+</details>
+<details class="sem" id="s15">
+<summary><b>S15</b> · 08/03 → 14/03<span class="ph">2 · Force &amp; seuil</span><span class="cible">24 km · 400 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">08/03</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">09/03</span></div><div class="jt seance">Repos, ou 30 min très lent si les jambes le demandent</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">11/03</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">12/03</span></div><div class="jt seance">Footing 40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">13/03</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">14/03</span></div><div class="jt longue">Sortie 1h10 tranquille FC&lt;150 sur terrain souple</div></div>
+<div class="note"><b>Note</b> Semaine de récupération : aucune intensité. Les descentes du Pic de Bertagne laissent des traces 8 à 10 jours</div>
+</details>
+<details class="sem" id="s16">
+<summary><b>S16</b> · 15/03 → 21/03<span class="ph">2 · Force &amp; seuil</span><span class="cible">34 km · 1000 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">15/03</span></div><div class="jt renfo">1 × 20 min (lundi)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">16/03</span></div><div class="jt seance">Footing 45 min + 6 lignes droites</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">18/03</span></div><div class="jt seance">Repos (renfo léger possible)</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">19/03</span></div><div class="jt seance">Footing 30 min FC&lt;145 + 4 lignes droites (déverrouillage)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">20/03</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour course"><div class="jn">Dimanche<span class="jd">21/03</span></div><div class="jt longue">COURSE : Grand Trail du Garlaban 13 km, 650 m D+, Roquevaire (dim 21/03 9h30). Effort de course, mais FC &lt; 172 dans les montées</div></div>
+<div class="note"><b>Note</b> Inscriptions OUVERTES depuis le 11/12 (Sportips, 18 €, 100/300 au 14/12). À trancher mi-février : à sauter si la Cugeoise n&#x27;est pas digérée</div>
+</details>
+<details class="sem" id="s17">
+<summary><b>S17</b> · 22/03 → 28/03<span class="ph">2 · Force &amp; seuil</span><span class="cible">36 km · 700 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">22/03</span></div><div class="jt renfo">1 × 20 min (début de semaine)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">23/03</span></div><div class="jt seance">Seuil 2×10 min (allure semi visée)</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">25/03</span></div><div class="jt seance">Repos (renfo léger possible)</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">26/03</span></div><div class="jt seance">Footing 30 min FC&lt;145 + 4 lignes droites (déverrouillage)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">27/03</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour course"><div class="jn">Dimanche<span class="jd">28/03</span></div><div class="jt longue">COURSE TEST : semi Run in Marseille si la date tombe ce week-end (non publiée). Sinon : test 10 km plat chrono</div></div>
+<div class="note"><b>Note</b> TEST CLÉ : recale l&#x27;objectif (voir onglet Repères)</div>
+</details>
+<details class="sem" id="s18">
+<summary><b>S18</b> · 29/03 → 04/04<span class="ph">2 · Force &amp; seuil</span><span class="cible">42 km · 1200 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">29/03</span></div><div class="jt renfo">2 × 20 min : mollets (montées sur pointes + descentes lentes), squats, fentes, step-ups, gainage</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">30/03</span></div><div class="jt seance">Seuil : 20 min échauffement + 3×12 min en faux plat montant + 10 min calme</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">01/04</span></div><div class="jt seance">Footing récup 40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">02/04</span></div><div class="jt seance">Côtes longues : 20 min échauffement + 5×5 min en côte 6-8 % au seuil (FC 163-172), retour en descente</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">03/04</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">04/04</span></div><div class="jt longue">Sortie longue 2h, 1 000 m D+, dernières 20 min en endurance active</div></div>
+</details>
+<details class="sem" id="s19">
+<summary><b>S19</b> · 05/04 → 11/04<span class="ph">3 · Spécifique Ventoux</span><span class="cible">46 km · 1500 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">05/04</span></div><div class="jt renfo">1 × 20 min</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">06/04</span></div><div class="jt seance">Côtes 4×6 min à allure 10 km en montée</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">08/04</span></div><div class="jt seance">Footing 40 min + 6 lignes droites</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">09/04</span></div><div class="jt seance">Montée continue 30 min allure course</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">10/04</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">11/04</span></div><div class="jt longue">Sortie longue 2h, 1 100 m D+ (ou Les Belles Gambettes si elles tombent le 11/04)</div></div>
+</details>
+<details class="sem" id="s20">
+<summary><b>S20</b> · 12/04 → 18/04<span class="ph">3 · Spécifique Ventoux</span><span class="cible">47 km · 1450 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">12/04</span></div><div class="jt renfo">1 × 20 min (entretien)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">13/04</span></div><div class="jt seance">Côtes 4×6 min à allure 10 km en montée</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">15/04</span></div><div class="jt seance">Footing 40-45 min + 6 lignes droites</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">16/04</span></div><div class="jt seance">MONTÉE CONTINUE à allure course : 35 min (Espigoulier, Gineste A/R, ou tapis 7-8 %). Marche active sur les passages &gt; 10 %</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">17/04</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">18/04</span></div><div class="jt longue">Sortie longue 2h, 1 000 m D+</div></div>
+</details>
+<details class="sem" id="s21">
+<summary><b>S21</b> · 19/04 → 25/04<span class="ph">3 · Spécifique Ventoux</span><span class="cible">46 km · 1800 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">19/04</span></div><div class="jt renfo">1 × 20 min</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">20/04</span></div><div class="jt seance">Côtes 4×6 min à allure 10 km en montée</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">22/04</span></div><div class="jt seance">Repos (renfo léger possible)</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">23/04</span></div><div class="jt seance">Footing 30 min FC&lt;145 + 4 lignes droites (déverrouillage)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">24/04</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour course"><div class="jn">Dimanche<span class="jd">25/04</span></div><div class="jt longue">COURSE : Les Belles Gambettes, trail 20 km, 1 350 m D+, Gémenos (25/04 selon KMS/runrun, 11/04 selon d&#x27;autres sources). En ENDURANCE ACTIVE, FC &lt; 165</div></div>
+<div class="note"><b>Note</b> Inscriptions pas ouvertes (veille quotidienne). Remplace Peynier</div>
+</details>
+<details class="sem" id="s22">
+<summary><b>S22</b> · 26/04 → 02/05<span class="ph">3 · Spécifique Ventoux</span><span class="cible">34 km · 1000 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">26/04</span></div><div class="jt renfo">1 × 20 min</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">27/04</span></div><div class="jt seance">Footing 50 min FC&lt;150 + 6 lignes droites</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">29/04</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">30/04</span></div><div class="jt seance">Montée continue 25 min à allure course (pas plus)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">01/05</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">02/05</span></div><div class="jt longue">Sortie 1h30 vallonnée FC&lt;150, dont 20 min de descente soutenue (les quadriceps vont travailler au Vernet)</div></div>
+<div class="note"><b>Note</b> Semaine allégée : tu cours un week-end à étapes dans 10 jours</div>
+</details>
+<details class="sem" id="s23">
+<summary><b>S23</b> · 03/05 → 09/05<span class="ph">3 · Spécifique Ventoux</span><span class="cible">46 km · 2600 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">03/05</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">04/05</span></div><div class="jt seance">Footing 45 min FC&lt;150 + 4×20 s vite en côte</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">06/05</span></div><div class="jt seance">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">07/05</span></div><div class="jt seance">Footing 25 min + 3 lignes droites, puis route vers Le Vernet</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">08/05</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">09/05</span></div><div class="jt longue">COURSE À ÉTAPES : Tour du Vernet (04), tour complet 35,6 km / 2 400 m D+. SAM 08/05 matin : Cross du Vernet 12 km, 450 m D+, roulant, FC &lt; 165. SAM après-midi : Verticale du Vernet 2,6 km, 800 m D+ (pentes à 45 %) — marche rapide puissante, c&#x27;est une séance de force, pas un sprint. DIM 09/05 matin : Trail du Vernet 21 km, 1 150 m D+, col de Mariaud à 1 900 m puis Grisonnière : allure Ventoux, FC 160-168</div></div>
+<div class="note"><b>Note</b> Répétition générale du Ventoux : même durée d&#x27;effort en montée, et le classement se joue sur le cumul. Attestation PPS à présenter. Altitude 1 900 m : première fois cette saison</div>
+</details>
+<details class="sem" id="s24">
+<summary><b>S24</b> · 10/05 → 16/05<span class="ph">3 · Spécifique Ventoux</span><span class="cible">26 km · 500 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">10/05</span></div><div class="jt renfo">1 × 15 min (léger)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">11/05</span></div><div class="jt seance">Repos</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">13/05</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">14/05</span></div><div class="jt seance">Footing 40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">15/05</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">16/05</span></div><div class="jt longue">Sortie 1h15 tranquille FC&lt;150, plat ou faux plat</div></div>
+<div class="note"><b>Note</b> Récupération : trois étapes en deux jours, pas de montée continue cette semaine</div>
+</details>
+<details class="sem" id="s25">
+<summary><b>S25</b> · 17/05 → 23/05<span class="ph">3 · Spécifique Ventoux</span><span class="cible">46 km · 1600 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">17/05</span></div><div class="jt renfo">1 × 20 min</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">18/05</span></div><div class="jt seance">Côtes 4×6 min à allure 10 km en montée</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">20/05</span></div><div class="jt seance">Repos (renfo léger possible)</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">21/05</span></div><div class="jt seance">Footing 30 min FC&lt;145 + 4 lignes droites (déverrouillage)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">22/05</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">23/05</span></div><div class="jt longue">RECO n°1 : Bédoin → Chalet Reynard à allure course (FC 160-168), puis redescente en footing</div></div>
+<div class="note"><b>Note</b> Reconnaissance sur place : la route du sommet n&#x27;est dégagée qu&#x27;à partir de mai</div>
+</details>
+<details class="sem" id="s26">
+<summary><b>S26</b> · 24/05 → 30/05<span class="ph">3 · Spécifique Ventoux</span><span class="cible">50 km · 1650 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">24/05</span></div><div class="jt renfo">1 × 20 min (entretien)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">25/05</span></div><div class="jt seance">Côtes 5×6 min à allure 10 km en montée</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">27/05</span></div><div class="jt seance">Footing 40-45 min + 6 lignes droites</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">28/05</span></div><div class="jt seance">MONTÉE CONTINUE à allure course : 45 min (Espigoulier, Gineste A/R ou tapis 7-8 %)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">29/05</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">30/05</span></div><div class="jt longue">Sortie longue 2h10, 1 100 m D+, un gel toutes les 30-40 min</div></div>
+</details>
+<details class="sem" id="s27">
+<summary><b>S27</b> · 31/05 → 06/06<span class="ph">3 · Spécifique Ventoux</span><span class="cible">55 km · 1800 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">31/05</span></div><div class="jt renfo">1 × 20 min (entretien)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">01/06</span></div><div class="jt seance">Côtes 3×10 min</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">03/06</span></div><div class="jt seance">Footing 40 min + mercredi 30 min optionnel</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">04/06</span></div><div class="jt seance">MONTÉE CONTINUE à allure course : 60 min (Espigoulier, Gineste A/R, ou tapis 7-8 %). Marche active sur les passages &gt; 10 %</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">05/06</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">06/06</span></div><div class="jt longue">Sortie longue 2h15, 1 200 m D+, AU CHAUD (fin de matinée)</div></div>
+<div class="note"><b>Note</b> Pic de charge</div>
+</details>
+<details class="sem" id="s28">
+<summary><b>S28</b> · 07/06 → 13/06<span class="ph">3 · Spécifique Ventoux</span><span class="cible">50 km · 1800 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">07/06</span></div><div class="jt renfo">1 × 20 min (entretien)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">08/06</span></div><div class="jt seance">Côtes 4×6 min</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">10/06</span></div><div class="jt seance">Repos (renfo léger possible)</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">11/06</span></div><div class="jt seance">Footing 30 min FC&lt;145 + 4 lignes droites (déverrouillage)</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">12/06</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">13/06</span></div><div class="jt longue">RECO n°2 : Bédoin → sommet complet à allure course, ravitaillement et tenue du jour J</div></div>
+<div class="note"><b>Note</b> Répétition générale (≥ 3 semaines avant)</div>
+</details>
+<details class="sem" id="s29">
+<summary><b>S29</b> · 14/06 → 20/06<span class="ph">4 · Affûtage</span><span class="cible">42 km · 1300 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">14/06</span></div><div class="jt renfo">1 × 15 min (léger)</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">15/06</span></div><div class="jt seance">Côtes 5×3 min</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">17/06</span></div><div class="jt seance">Footing récup 40 min FC&lt;145</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">18/06</span></div><div class="jt seance">Montée continue 40 min allure course</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">19/06</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">20/06</span></div><div class="jt longue">Sortie longue 1h45, 900 m D+</div></div>
+<div class="note"><b>Note</b> Volume -20 %</div>
+</details>
+<details class="sem" id="s30">
+<summary><b>S30</b> · 21/06 → 27/06<span class="ph">4 · Affûtage</span><span class="cible">34 km · 1000 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">21/06</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">22/06</span></div><div class="jt seance">Côtes 5×3 min</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">24/06</span></div><div class="jt seance">Footing 35 min</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">25/06</span></div><div class="jt seance">Montée continue 25 min allure course</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">26/06</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">27/06</span></div><div class="jt longue">Sortie 1h15 vallonnée</div></div>
+<div class="note"><b>Note</b> Volume -35 %. Dernière montée longue ≥ 10 jours avant</div>
+</details>
+<details class="sem" id="s31">
+<summary><b>S31</b> · 28/06 → 04/07<span class="ph">4 · Affûtage</span><span class="cible">18 km · 300 m D+</span></summary>
+<div class="jour"><div class="jn">Lundi<span class="jd">28/06</span></div><div class="jt repos">Repos</div></div>
+<div class="jour"><div class="jn">Mardi / Mercredi<span class="jd">29/06</span></div><div class="jt seance">30 min + 4×2 min allure course en côte</div></div>
+<div class="jour"><div class="jn">Jeudi<span class="jd">01/07</span></div><div class="jt seance">Repos</div></div>
+<div class="jour"><div class="jn">Vendredi<span class="jd">02/07</span></div><div class="jt seance">Footing 25 min</div></div>
+<div class="jour"><div class="jn">Samedi<span class="jd">03/07</span></div><div class="jt repos">Coupure</div></div>
+<div class="jour"><div class="jn">Dimanche<span class="jd">04/07</span></div><div class="jt longue">Sam : 15 min décrassage + 3 lignes droites. DIM 04/07 : SEMI DU MONT-VENTOUX (21,6 km, 1 610 m D+)</div></div>
+<div class="note"><b>Note</b> Semaine de course : sommeil, hydratation, rien de nouveau</div>
+</details></section>
+
+<section id="zones"><h2>Zones cardiaques</h2>
+  <div class="box warn"><h3>Provisoires</h3>
+  <p>Calculées sur une FC max <b>estimée à 170</b> (Tanaka à 50 ans = 173) et une FC de repos de 49, méthode Karvonen.
+  Ta montre, elle, est réglée sur 182 : toutes ses statistiques de zones sont fausses, ne pilote pas dessus.</p>
+  <p>Si l'estimation est fausse de 10 bpm, chaque borne l'est de 7. D'ici le test : plafond 143 en sortie longue, moins de 140 en footing facile.</p></div>
+  <table class="z"><thead><tr><th>Zone</th><th>FC</th><th>Usage</th></tr></thead><tbody>
+<tr><td><b>Z1</b><br><span class="zn">Récupération</span></td><td class="fc">110-122<br><span class="zp">60-70 % FC max</span></td><td>Décrassage, footing du lendemain de course. Tu dois pouvoir chanter.</td></tr>
+<tr class="z2"><td><b>Z2</b><br><span class="zn">ENDURANCE FONDAMENTALE</span></td><td class="fc">122-136<br><span class="zp">70-80 % FC max</span></td><td>LE socle : 80 % de ton volume, sorties longues comprises. Conversation en phrases entières. Vise le milieu de la zone, pas le haut.</td></tr>
+<tr><td><b>Z3</b><br><span class="zn">Tempo / allure marathon</span></td><td class="fc">136-148<br><span class="zp">80-87 % FC max</span></td><td>Zone grise, celle où tu te laisses emmener sans le vouloir : phrases courtes, respiration audible. C&#x27;est là qu&#x27;était ta sortie du 13/12 (145 de moyenne) et c&#x27;est pour ça qu&#x27;elle a décroché.</td></tr>
+<tr><td><b>Z4</b><br><span class="zn">Seuil</span></td><td class="fc">148-160<br><span class="zp">87-93 % FC max</span></td><td>Allure tenable environ 1 h en course. 3-4 mots à la fois. Séances de seuil et côtes longues de la phase 2.</td></tr>
+<tr><td><b>Z5</b><br><span class="zn">VO2 max</span></td><td class="fc">160-170<br><span class="zp">93-100 % FC max</span></td><td>Côtes courtes, dernières minutes d&#x27;une course. Tu ne parles plus. Rare dans ce plan.</td></tr>
+</tbody></table>
+  <div class="box"><h3>Après le test de seuil</h3>
+  <p>FC moyenne de tes 20 minutes :<br><input type="number" id="seuil" min="90" max="210" placeholder="—" oninput="maj()"></p>
+  <div id="zseuil"></div></div>
+  <div class="box"><h3>Prouvé à la ceinture</h3>
+  <p>141 sur un footing à 6:19/km (08/12). 145 de moyenne et 153 de pic sur 1h24 vallonnée (13/12). Repos 49 à 52.
+  Les 184 à 200 bpm des sorties d'automne sont des artéfacts du capteur au poignet.</p></div>
+</section>
+
+<section id="renfo"><h2>Renforcement</h2>
+  <div class="box"><h3>Comment ça marche</h3>
+  <p>Le bloc A (genou droit) tourne toute l'année, 3 à 4 fois par semaine. Les blocs B à E suivent les phases : un seul est actif à la fois.
+  Règle de la douleur : 3/10 maximum, et pas plus mal le lendemain.</p></div>
+  <details class="sec ba"><summary>A. GENOU DROIT — routine prioritaire (document du 29/11/2026)</summary>
+<div class="ex"><div class="exn">Cadre</div><div class="dose" class="alerte">3 à 4 fois par semaine, 15-20 min</div><div class="exe">Douleur arrière-extérieur du genou droit en descente (tendon poplité ou biceps fémoral). Règle de la douleur : 3/10 maximum pendant l&#x27;exercice, et le lendemain pas plus mal que d&#x27;habitude. Sinon : moins de séries, amplitude plus petite, charge plus légère.</div><div class="pq">C&#x27;est la seule chose du plan qui passe avant la course à pied : un tendon qui lâche en mars coûte la Cugeoise ET le Ventoux.</div></div>
+<div class="ex"><div class="exn">Isométrie du tendon</div><div class="dose">5 × 30 à 45 s, récup 30 s</div><div class="exe">Assis, talon droit contre le pied d&#x27;une chaise, pousse comme pour plier le genou sans que la jambe bouge, à 60 % de ta force.</div><div class="pq">C&#x27;est ce qui calme le mieux un tendon douloureux. À faire MÊME les jours où ça fait mal.</div></div>
+<div class="ex"><div class="exn">Rotation interne contre élastique</div><div class="dose">3 × 15</div><div class="exe">Assis, genou plié à 90°, élastique autour de l&#x27;avant du pied : tire le pied vers l&#x27;intérieur, lentement.</div><div class="pq">Cible directement le poplité, qui est le suspect n°1.</div></div>
+<div class="ex"><div class="exn">Pont fessier sur une jambe</div><div class="dose">3 × 12 par côté</div><div class="exe">Sur le dos, un pied au sol, monte le bassin sans cambrer.</div><div class="pq">Fessier et ischios : ce qui manque quand le tendon compense.</div></div>
+<div class="ex"><div class="exn">Abduction couché sur le côté</div><div class="dose">3 × 15 par côté</div><div class="exe">Jambe du dessus tendue, montée un peu vers l&#x27;arrière. Élastique autour des genoux quand ça devient facile.</div><div class="pq">Moyen fessier : il tient le genou aligné en descente.</div></div>
+<div class="ex"><div class="exn">Marche latérale élastique</div><div class="dose">3 × 10 pas par côté</div><div class="exe">Élastique autour des genoux ou des chevilles, genoux légèrement fléchis.</div><div class="pq">Même objectif, en charge et en mouvement.</div></div>
+<div class="ex"><div class="exn">Équilibre sur une jambe</div><div class="dose">3 × 30 s</div><div class="exe">Genou légèrement fléchi, puis yeux fermés quand c&#x27;est facile.</div><div class="pq">Proprioception : sentier technique, pierriers de la Cugeoise.</div></div>
+<div class="ex"><div class="exn">Leg curl au sol sur une serviette</div><div class="dose" class="alerte">3 × 10 — À PARTIR DE LA SEMAINE 3, soit à partir du 14/12/2026</div><div class="exe">Couché sur le dos, talons sur une serviette : monte le bassin et ramène les talons vers les fesses.</div><div class="pq">Ischios en chaîne fermée. Tu entres dans cette phase aujourd&#x27;hui, si la semaine 2 est passée sans douleur croissante.</div></div>
+<div class="ex"><div class="exn">Descente de marche contrôlée</div><div class="dose" class="alerte">3 × 10 — À PARTIR DE LA SEMAINE 3, soit à partir du 14/12/2026</div><div class="exe">Debout sur une marche sur la jambe droite, descends l&#x27;autre talon vers le sol en 3 secondes. Le genou droit reste aligné avec le pied. Commence par une petite marche, puis plus haute, puis une charge dans les mains.</div><div class="pq">C&#x27;est L&#x27;exercice des descentes en course. Si elle fait mal, tu la retires et tu gardes le reste.</div></div>
+<div class="ex"><div class="exn">Détente (tous les jours si tu veux)</div><div class="dose">5 min</div><div class="exe">Rouleau arrière de cuisse et mollet, puis extérieur de cuisse et fessier (1 min chacun, sans appuyer sur le point douloureux). Étirements : ischios allongé serviette sous le pied 3 × 30 s, fessier 3 × 30 s, mollet contre un mur jambe tendue puis pliée 2 × 30 s par côté.</div><div class="pq">Glace 15 min après l&#x27;effort si c&#x27;est douloureux.</div></div>
+<div class="ex"><div class="exn">Quand consulter</div><div class="dose">—</div><div class="exe">Douleur qui ne baisse pas après 2 à 3 semaines de routine ; genou qui gonfle, se bloque ou lâche.</div><div class="pq">Une échographie sépare poplité, biceps fémoral et ménisque. Conseils généraux, qui ne remplacent pas un avis médical.</div></div>
+</details>
+<details class="sec bb"><summary>B. CIRCUIT FONDATIONS — phase 1, jusqu&#x27;au 24/01/2027 (c&#x27;est celui de cette semaine)</summary>
+<div class="ex"><div class="exn">Format</div><div class="dose" class="alerte">2 × 20 min par semaine, ou 1 circuit de 40-45 min en 3 tours, récup 60-90 s entre les tours</div><div class="exe">Au poids du corps, l&#x27;objectif est la qualité d&#x27;exécution et l&#x27;habitude, pas la charge.</div><div class="pq">Tu sors d&#x27;un automne à 21-34 km par semaine : le corps doit apprendre à encaisser avant de pousser.</div></div>
+<div class="ex"><div class="exn">Squats</div><div class="dose">3 × 15</div><div class="exe">Pieds largeur de hanches, descente jusqu&#x27;à la cuisse parallèle, genoux dans l&#x27;axe des pieds, talons au sol.</div><div class="pq">Base de la montée.</div></div>
+<div class="ex"><div class="exn">Fentes marchées</div><div class="dose">3 × 10 par jambe</div><div class="exe">Grand pas, genou arrière vers le sol sans le toucher, buste droit.</div><div class="pq">Reproduit l&#x27;appui unique de la course en côte.</div></div>
+<div class="ex"><div class="exn">Step-ups</div><div class="dose">3 × 12 par jambe</div><div class="exe">Sur une marche ou un banc 30-40 cm, monte en poussant sur la jambe du dessus, redescends en contrôlant.</div><div class="pq">Le geste exact du Ventoux : 1 610 m de D+, c&#x27;est 1 610 m de step-up.</div></div>
+<div class="ex"><div class="exn">Mollets debout (montées sur pointes)</div><div class="dose">3 × 20</div><div class="exe">Sur une marche, amplitude complète. En phase 1, PAS de descente lente excentrique.</div><div class="pq">La descente excentrique courbature 48 à 72 h : elle gâche la séance de côtes ou de seuil qui suit.</div></div>
+<div class="ex"><div class="exn">Gainage ventral</div><div class="dose">3 × 45 s</div><div class="exe">Corps aligné, fessiers serrés, pas de bascule du bassin.</div><div class="pq">Le gainage tient la foulée quand la fatigue arrive — exactement ce qui a lâché dimanche.</div></div>
+<div class="ex"><div class="exn">Gainage latéral</div><div class="dose">3 × 30 s par côté</div><div class="exe">Hanche haute, épaule à l&#x27;aplomb du coude.</div><div class="pq">Stabilité du bassin en appui unique.</div></div>
+<div class="ex"><div class="exn">Chaise contre le mur</div><div class="dose">3 × 45 s</div><div class="exe">Cuisses parallèles au sol, dos plaqué.</div><div class="pq">Isométrie du quadriceps, bien tolérée par le genou.</div></div>
+</details>
+<details class="sec bc"><summary>C. CIRCUIT FORCE ET DESCENTE — phase 2, du 25/01 au 07/03/2027 (préparation de la Cugeoise)</summary>
+<div class="ex"><div class="exn">Format</div><div class="dose" class="alerte">1 × 20-25 min, en DÉBUT de semaine (lundi ou mardi)</div><div class="exe">On passe en charge : haltères, sac à dos lesté ou bouteilles d&#x27;eau. Moins de répétitions, plus lourd, exécution lente.</div><div class="pq">La Cugeoise, c&#x27;est 1 738 m de DESCENTE. La descente ne se travaille pas en courant plus, elle se travaille en excentrique.</div></div>
+<div class="ex"><div class="exn">Squat gobelet chargé</div><div class="dose">4 × 8</div><div class="exe">Charge tenue contre la poitrine, 3 s pour descendre, remontée dynamique.</div><div class="pq">Force maximale des jambes.</div></div>
+<div class="ex"><div class="exn">Fentes marchées chargées</div><div class="dose">3 × 10 par jambe</div><div class="exe">Avec charge, buste droit.</div><div class="pq">Force unipodale en mouvement.</div></div>
+<div class="ex"><div class="exn">Step-up haut chargé</div><div class="dose">3 × 8 par jambe</div><div class="exe">Banc 40-50 cm, charge dans les mains, sans élan.</div><div class="pq">Le muscle de la montée raide.</div></div>
+<div class="ex"><div class="exn">Soulevé de terre roumain sur une jambe</div><div class="dose">3 × 8 par jambe</div><div class="exe">Jambe d&#x27;appui légèrement fléchie, bascule du buste vers l&#x27;avant, dos plat, charge légère.</div><div class="pq">Ischios et chaîne postérieure, donc la zone même de ta douleur : c&#x27;est de la prévention, pas de l&#x27;esthétique.</div></div>
+<div class="ex"><div class="exn">Squat bulgare excentrique</div><div class="dose">3 × 8 par jambe — 3 s à la descente</div><div class="exe">Pied arrière sur un banc, descente en 3 secondes, remontée normale.</div><div class="pq">Prépare le genou aux impacts de descente. À placer au moins 72 h avant une séance de côtes ou une course.</div></div>
+<div class="ex"><div class="exn">Step-down (descente de marche chargée)</div><div class="dose">3 × 10 par jambe</div><div class="exe">Progression directe de l&#x27;exercice A du genou : marche plus haute, puis charge dans les mains.</div><div class="pq">Le transfert le plus direct vers les descentes de la Cugeoise.</div></div>
+<div class="ex"><div class="exn">Mollets chargés, jambe tendue puis genou fléchi</div><div class="dose">4 × 12 puis 3 × 15</div><div class="exe">Genou tendu = jumeaux, genou fléchi = soléaire. Descente lente autorisée à partir de cette phase.</div><div class="pq">Le soléaire est le moteur oublié des pentes à 9-10 %.</div></div>
+<div class="ex"><div class="exn">Gainage dynamique</div><div class="dose">Planche 3 × 60 s, latérale 3 × 45 s, dead bug 3 × 10</div><div class="exe">Dead bug : sur le dos, bras et jambe opposés qui s&#x27;éloignent, bas du dos plaqué au sol.</div><div class="pq">Tronc sous fatigue.</div></div>
+</details>
+<details class="sec bd"><summary>D. CIRCUIT SPÉCIFIQUE MONTÉE — phase 3, du 12/04 au 13/06/2027</summary>
+<div class="ex"><div class="exn">Format</div><div class="dose">1 × 20 min d&#x27;entretien, jamais la veille d&#x27;une montée continue</div><div class="exe">Le gros du travail est alors dans les côtes courues. Le renfo ne fait plus que maintenir.</div><div class="pq">Le Ventoux est une montée pure : 21,6 km sans un mètre de descente. Tout va au soléaire et au tronc.</div></div>
+<div class="ex"><div class="exn">Mollets soléaire chargés</div><div class="dose">4 × 15 genou fléchi</div><div class="exe">Assis avec charge sur les cuisses, ou debout genou fléchi.</div><div class="pq">Le muscle qui tient 2h30 de pente.</div></div>
+<div class="ex"><div class="exn">Step-ups hauts en série longue</div><div class="dose">3 × 20 par jambe</div><div class="exe">Banc 40 cm, rythme régulier, sans charge ou légère.</div><div class="pq">Endurance de force, pas force max.</div></div>
+<div class="ex"><div class="exn">Chaise contre le mur</div><div class="dose">3 × 90 s</div><div class="exe">Cuisses parallèles.</div><div class="pq">Isométrie longue : le quadriceps en pente raide.</div></div>
+<div class="ex"><div class="exn">Fléchisseurs de hanche (genou à la poitrine, élastique)</div><div class="dose">3 × 15 par côté</div><div class="exe">Élastique sur la cheville, monte le genou haut, buste droit.</div><div class="pq">En pente raide, c&#x27;est lui qui remonte la jambe. Rarement travaillé, souvent limitant au-delà de 10 %.</div></div>
+<div class="ex"><div class="exn">Gainage complet</div><div class="dose">Planche 3 × 60 s, latérale 3 × 45 s</div><div class="exe">—</div><div class="pq">Entretien.</div></div>
+</details>
+<details class="sec be"><summary>E. AFFÛTAGE — du 14/06 au 04/07/2027</summary>
+<div class="ex"><div class="exn">Format</div><div class="dose" class="alerte">1 × 15 min léger la semaine S30, RIEN la semaine de course</div><div class="exe">Isométrie du genou, gainage, équilibre. Aucune charge, aucun excentrique.</div><div class="pq">Dans les 10 derniers jours, le renfo ne peut plus rien gagner et peut tout perdre.</div></div>
+</details>
+<details class="sec bf"><summary>F. RÈGLES DE PLACEMENT DANS LA SEMAINE</summary>
+<div class="ex"><div class="exn">Début de semaine</div><div class="dose">Lundi ou mardi, jamais après mercredi</div><div class="exe">Le renfo se place APRÈS la sortie longue du dimanche et LOIN de la séance de qualité du vendredi.</div><div class="pq">Une séance de qualité se court sur des jambes fraîches ; un renfo mal placé la transforme en séance moyenne.</div></div>
+<div class="ex"><div class="exn">Excentrique</div><div class="dose">72 h minimum avant une séance de côtes, un test ou une course</div><div class="exe">Descentes lentes, squats bulgares excentriques, step-downs chargés.</div><div class="pq">Ça courbature 48 à 72 h. C&#x27;est la seule modification faite au renfo du 09/12, et elle était justifiée.</div></div>
+<div class="ex"><div class="exn">Semaine de course</div><div class="dose">Renfo supprimé</div><div class="exe">Voir la colonne Renforcement du calendrier, qui dit « — ».</div><div class="pq">Rien de nouveau dans les 10 jours avant un dossard.</div></div>
+<div class="ex"><div class="exn">Si une séance saute</div><div class="dose">Elle ne se rattrape pas</div><div class="exe">Le genou (bloc A) fait exception : lui, tu le fais même les semaines creuses, même les jours de douleur, parce que l&#x27;isométrie soulage.</div><div class="pq">Même règle que pour la course à pied.</div></div>
+<div class="ex"><div class="exn">Ordre dans la séance</div><div class="dose">Genou d&#x27;abord, circuit ensuite</div><div class="exe">Le bloc A sert aussi d&#x27;échauffement. Si tu manques de temps, tu coupes le circuit, pas le genou.</div><div class="pq">Priorité à ce qui protège.</div></div>
+</details>
+<details class="sec bg"><summary>G. MATÉRIEL</summary>
+<div class="ex"><div class="exn">Indispensable</div><div class="dose">Un élastique de résistance moyenne, un rouleau de massage, une marche ou un banc</div><div class="exe">—</div><div class="pq">Tout le reste du plan tient au poids du corps.</div></div>
+<div class="ex"><div class="exn">Pour la phase 2 (25/01)</div><div class="dose">Deux haltères 8-12 kg, ou un sac à dos chargeable à 10-15 kg</div><div class="exe">Le sac à dos de trail chargé en bouteilles fait très bien l&#x27;affaire.</div><div class="pq">À prévoir avant fin janvier, pas en urgence.</div></div>
+</details>
+</section>
+
+<section id="courses"><h2>Courses de la saison</h2><div class="course ok"><div class="cd">29/11/2026</div><div class="cn">L&#x27;Éguillienne, trail découverte</div><div class="cm">Éguilles · 18 km · 490 m D+ · payé €</div><div class="ci">✅ Inscrit, PPS OK</div><div class="cr">Sortie longue en endurance</div></div>
+<div class="course ok"><div class="cd">06/12/2026</div><div class="cn">Montée de Ste Anne</div><div class="cm">Lambesc · 15,2 km · 330 m D+ · 15 €</div><div class="ci">✅ Courue : 1h20:22, 195e/517, 18e/41 M3H</div><div class="cr">Nouvelle référence chronométrée : 4:21/km-effort</div></div>
+<div class="course att"><div class="cd">07/02/2027</div><div class="cn">10 km de Gémenos</div><div class="cm">Gémenos · 10 km · 0 m D+ · 18 €</div><div class="ci">⚠️ Inscrit, PPS À JOINDRE sur KMS</div><div class="cr">Route plate : ton objectif 42 min, repère recalé au 07/12 : 49-51 min</div></div>
+<div class="course ok"><div class="cd">07/03/2027</div><div class="cn">Trail de la Sainte-Baume, LA BOUCLE CUGEOISE</div><div class="cm">Cuges-les-Pins · 26,5 km · 1700 m D+ · bourse €</div><div class="ci">✅ Inscrit : dossard obtenu à la bourse (03/12/2026)</div><div class="cr">OBJECTIF INTERMÉDIAIRE n°1 — 44 km-effort, départ 9h00, barrière 15h45</div></div>
+<div class="course off"><div class="cd">07/03/2027</div><div class="cn">Trail de la Sainte-Baume, Manon des Sources</div><div class="cm">Cuges-les-Pins · 17 km · 0 m D+ · 0 €</div><div class="ci">⛔ Abandonnée : remplacée par la Boucle Cugeoise</div><div class="cr">—</div></div>
+<div class="course att"><div class="cd">21/03/2027</div><div class="cn">Grand Trail du Garlaban</div><div class="cm">Roquevaire · 13 km · 650 m D+ · 18 €</div><div class="ci">⏳ À faire : INSCRIPTIONS OUVERTES depuis le 11/12 (100 inscrits sur 300 au 14/12, aucune urgence)</div><div class="cr">Trail court, force en montée. 2 semaines après la Cugeoise : à trancher mi-février selon la récupération</div></div>
+<div class="course att"><div class="cd">fin mars 2027</div><div class="cn">Run in Marseille, semi</div><div class="cm">Marseille · 21,1 km · 0 m D+ · non publié €</div><div class="ci">❓ Date non publiée (veille) : à garder ?</div><div class="cr">Test chrono plat qui recale l&#x27;objectif</div></div>
+<div class="course att"><div class="cd">25/04/2027 ?</div><div class="cn">Les Belles Gambettes, trail</div><div class="cm">Gémenos · 20 km · 1350 m D+ · ≈ 25 €</div><div class="ci">⏳ À faire : inscriptions pas ouvertes (veille). Date 25/04 ou 11/04 selon les sources</div><div class="cr">Sortie longue en endurance active, remplace Peynier</div></div>
+<div class="course ok"><div class="cd">08-09/05/2027</div><div class="cn">Tour du Vernet, TOUR COMPLET (3 étapes)</div><div class="cm">Le Vernet (04) · 35,6 km · 2400 m D+ · 35 à 45 €</div><div class="ci">✅ Inscrit (formule tour complet à confirmer)</div><div class="cr">OBJECTIF INTERMÉDIAIRE n°2 — répétition générale du Ventoux. PPS à présenter</div></div>
+<div class="course off"><div class="cd">09/05/2027</div><div class="cn">Trail des 5 Calanques, Trail de l&#x27;Érevine</div><div class="cm">Ensuès-la-Redonne · 15 km · 0 m D+ · 0 €</div><div class="ci">⛔ Abandonnée : même week-end que le Tour du Vernet</div><div class="cr">—</div></div>
+<div class="course ok"><div class="cd">04/07/2027</div><div class="cn">Semi-marathon du Mont-Ventoux</div><div class="cm">Bédoin · 21,6 km · 1610 m D+ · 49 €</div><div class="ci">✅ Dossard confirmé (07/12/2026). PPS ou licence FFA à présenter au retrait</div><div class="cr">OBJECTIF PRINCIPAL (+ navette retour 6 €, + frais)</div></div></section>
+
+<section id="reperes"><h2>Repères</h2><details class="sec"><summary>LA COURSE</summary>
+<div class="kv"><div class="k">Date</div><div class="v">Dimanche 4 juillet 2027, départ Bédoin, arrivée sommet du Ventoux (1 910 m)</div></div>
+<div class="kv"><div class="k">Parcours</div><div class="v">21,6 km, 1 610 m D+, 7,5 % de moyenne, RD974 : Saint-Estève, forêt à 9-10 %, Chalet Reynard, stèle Simpson</div></div>
+<div class="kv"><div class="k">Repères 2026</div><div class="v">Vainqueur 1h33, 1re femme 1h44, 50e 1h55, 1 544 classés</div></div>
+<div class="kv"><div class="k">Inscription</div><div class="v">DOSSARD CONFIRMÉ (confirmé par S. le 07/12/2026, après tirage au sort). Reste à présenter un PPS valide ou une licence FFA au retrait du dossard</div></div>
+</details>
+<details class="sec"><summary>ZONES</summary>
+<div class="kv"><div class="k">AVERTISSEMENT ZONES (07/12/2026)</div><div class="v">Zones NON VALIDÉES. À Ste Anne, course de 1h20 à 11,35 km/h, tu as tourné à FC moyenne 150 et pic 164 : tu n’es jamais entré dans la zone « seuil » affichée ci-dessous. Soit tu as couru en dessous de tes moyens, soit ta FC max réelle est bien plus basse que les 195-200 que la montre affiche sur des footings faciles. Tant qu’un test ne tranche pas, pilote à la sensation et au chrono, pas à la FC</div></div>
+<div class="kv"><div class="k">Ceinture reçue le 08/12/2026</div><div class="v">Priorité n°1 réglée. Porte-la à chaque séance : la mesure au poignet est démentie par les données (200 puls le 29/11, 184-188 sur des footings calmes, contre 164 en pic sur une course de 1h20)</div></div>
+<div class="kv"><div class="k">CEINTURE CONFIRMÉE (14/12/2026)</div><div class="v">Vérifié dans le fichier FIT de la sortie du 13/12, pas sur parole : la séance contient un capteur « heart_rate » en ANT+, pile correcte, à côté de la fenix 6X. Les 145 de dimanche et les 141 de mardi sont donc de VRAIS chiffres. C&#x27;est la première base cardiaque fiable du plan</div></div>
+<div class="kv"><div class="k">ZONES GARMIN À CORRIGER</div><div class="v">Tes zones dans Garmin sont calculées en % d&#x27;une FC max de 182. Résultat : la zone 4 commence à 146, et ta sortie longue en endurance ressort à 62 % en « zone 4 » avec un effet d&#x27;entraînement 4,3 étiqueté TEMPO. Tant que la FC max paramétrée est fausse, aucune statistique de zone Garmin n&#x27;a de sens — ne pilote pas dessus. Après le test du 18/12, on repasse les zones en % du seuil lactique dans Garmin Connect</div></div>
+<div class="kv"><div class="k">TEST DE SEUIL : vendredi 18/12</div><div class="v">20 min échauffement progressif, puis 20 min à l’allure maximale tenable sur plat ou faux plat régulier (départ contrôlé, sans accélération finale), puis 10 min calme. La FC moyenne de ces 20 min est ton seuil. Zones recalées ensuite : endurance &lt; 80 % du seuil, allure course Ventoux ≈ 92-97 % du seuil. Un test d’effort chez le cardiologue reste le seul moyen d’avoir la FC max réelle</div></div>
+<div class="kv"><div class="k">Endurance</div><div class="v">FC &lt; 150 : tu peux parler. 80 % du volume. ATTENTION : cette borne est elle-même en sursis depuis le 13/12 (voir « Ce que dit vraiment la sortie du 13/12 »). D&#x27;ici le test, cale les sorties longues à FC 140-145 plutôt qu&#x27;à 149</div></div>
+<div class="kv"><div class="k">Seuil</div><div class="v">Les 163-172 écrits dans les séances de la phase 2 sont très probablement FAUX : avec une FC max autour de 170, ils seraient inatteignables. Fourchette provisoire crédible : 150-158. Toutes les séances de seuil du 25/01 au 28/03 seront réécrites avec le résultat du test du 18/12</div></div>
+<div class="kv"><div class="k">Allure course Ventoux</div><div class="v">Haut de la Z3, provisoirement FC 136-148 en montée continue. À recaler après le test</div></div>
+<div class="kv"><div class="k">Ce que dit ton âge</div><div class="v">50 ans : la formule de Tanaka donne une FC max de 173, et celle de 220 - l&#x27;âge donne 170. Ta montre est réglée sur 182, soit la FC max d&#x27;un homme de 38 ans. C&#x27;est la source de toutes les zones fausses. Un test d&#x27;effort chez le cardiologue reste le seul moyen de trancher pour de bon</div></div>
+<div class="kv"><div class="k">Âge physiologique Garmin</div><div class="v">43,5 ans au 14/12, soit 6,5 ans de moins que ton âge réel, stable. Deux leviers identifiés par Garmin : l&#x27;IMC (23,8 pour une cible à 21,6, soit environ 6 kg) et le nombre de jours actifs soutenus (2,5 par semaine pour 3 visés). Sur 1 610 m de D+, 6 kg en moins valent plusieurs minutes — mais pas en janvier, et pas pendant une montée en charge</div></div>
+</details>
+<details class="sec"><summary>POINT AU 14/12/2026</summary>
+<div class="kv"><div class="k">Mardi 08/12</div><div class="v">7,14 km en 45:06, 6:19/km, FC moyenne 141, 2 °C, boucle Mazargues-Baumettes, 529 kcal. Première séance après la ceinture : consigne « footing récup 45 min FC &lt; 145 » tenue au chiffre près. C&#x27;est exactement ce que la semaine demandait, et c&#x27;est la première fois depuis octobre qu&#x27;une séance de récupération est courue en récupération</div></div>
+<div class="kv"><div class="k">La question est tranchée</div><div class="v">C&#x27;était bien la CEINTURE : le fichier de dimanche contient un capteur de FC ANT+ séparé de la montre. Les 141 de mardi à 6:19/km par 2 °C sont donc une vraie FC d&#x27;endurance, et on a enfin une base de travail au lieu d&#x27;estimations</div></div>
+<div class="kv"><div class="k">Mercredi 09/12 (renfo)</div><div class="v">Circuit 40-45 min, 3 tours : fentes marchées, step-ups, squats bulgares, mollets debout, gainage ventral et latéral, chaise contre le mur. Une seule modification par rapport à la séance type : PAS de descente lente excentrique sur les mollets. Elle courbature 48 à 72 h et tu cours des côtes vendredi — c&#x27;est la séance de vendredi qui compte, pas le renfo</div></div>
+<div class="kv"><div class="k">Vendredi 11/12 (côtes 7×45 s)</div><div class="v">NON FAITE : aucune activité enregistrée le 11/12 dans Garmin. C&#x27;est la séance qui devait donner ton premier chiffre de FC haute, et elle est donc reportée de fait sur le test de vendredi prochain. Pas de rattrapage : on reprend le plan là où il en est</div></div>
+<div class="kv"><div class="k">Dimanche 13/12 — la séance de référence</div><div class="v">14,2 km / 279 m D+ en 1h24:13, 5:56/km de moyenne, FC moyenne 145, FC max 153, cadence 164, 1 050 kcal. Consigne « FC &lt; 150 » tenue : 2 min 52 au-dessus de 150 sur 1h24, jamais 155. Première mesure d&#x27;endurance longue propre depuis le début du plan</div></div>
+<div class="kv"><div class="k">Ce que dit vraiment la sortie du 13/12</div><div class="v">Le découplage. Sur les 30 premières minutes : 5,55 km à 5:24/km pour 116 m D+ et FC 141. Sur les 30 dernières : 4,48 km à 6:40/km pour 108 m D+ et FC 147. Même dénivelé, FC quasi identique, mais 24 % d&#x27;allure en moins. Une sortie longue de 1h24 en endurance ne doit pas coûter ça : soit FC 145-148 n&#x27;est pas de l&#x27;endurance pour toi (donc FC max réelle basse, cohérent avec le pic à 153), soit tu es parti trop vite, soit tu manquais de sucre et de fond. Le test de vendredi sépare les hypothèses</div></div>
+<div class="kv"><div class="k">Effort ressenti 10/10 ?</div><div class="v">Garmin a enregistré un effort perçu de 10 et un ressenti « très fort » sur cette sortie. Si c&#x27;est toi qui l&#x27;as saisi, c&#x27;est un signal majeur : une sortie longue en endurance doit se finir à 5 ou 6 sur 10, pas à 10. Dis-le moi, ça change la lecture du découplage</div></div>
+<div class="kv"><div class="k">Volume réel de la semaine 07-13/12</div><div class="v">21,3 km, 474 m D+, 2h09, 2 séances, pour 27 km et 600 m visés : -21 %, à cause du vendredi sauté. C&#x27;est la première semaine sous la cible après trois semaines à +23 %, et après une course le 06/12 : ce n&#x27;est pas un problème, c&#x27;est même une décharge bienvenue. Elle est acceptée telle quelle</div></div>
+<div class="kv"><div class="k">Le mercredi de 30 min (accordé le 14/12)</div><div class="v">OUI, à trois conditions : 30 min et pas 40, FC sous 140 (donc nettement plus lent que ton allure spontanée), terrain plat et souple. En échange le mardi passe de 50 à 40 min, ce qui amène la semaine à environ 35 km contre 21,3 la semaine passée : +65 %, c&#x27;est déjà le maximum acceptable, et c&#x27;est pour ça que le mardi est raboté. Ce mercredi est un JOKER, pas une habitude : tu le prends les semaines sans course et sans grosse séance le jeudi, et tu le sautes si le Body Battery du matin est sous 40, si la VFC sort de 35-51, ou si le genou droit parle. Il ne gêne pas le test de vendredi puisque jeudi reste en repos complet</div></div>
+<div class="kv"><div class="k">Récupération au 14/12</div><div class="v">Sommeil 7h59, score 88, VFC 41 ms dans ta fourchette habituelle (35-51), Body Battery 66 au réveil. FC de repos 52 contre 49 de moyenne sur 7 jours : +3, cohérent avec une sortie longue la veille, rien d&#x27;inquiétant. Tu es en état de faire la semaine telle qu&#x27;elle est écrite</div></div>
+<div class="kv"><div class="k">Côté courses : Garlaban est OUVERT</div><div class="v">La veille quotidienne de 08h00 a tourné tous les jours jusqu&#x27;au 14/12. Un seul mouvement : le Grand Trail du Garlaban 13 km (21/03) a ouvert ses inscriptions le 11/12, 18 €, 100 inscrits sur 300 au 14/12 — pas d&#x27;urgence, et la décision se prend mi-février selon la récupération de la Cugeoise. Les Belles Gambettes (Gémenos) et Run in Marseille : veille silencieuse jusqu&#x27;au 14/12, toujours pas datées. Rien à faire de ton côté, la veille te prévient</div></div>
+<div class="kv"><div class="k">Ce qui reste à joindre</div><div class="v">PPS sur KMS pour le 10 km de Gémenos du 07/02, et PPS ou licence FFA à présenter au retrait des dossards de la Cugeoise et du Ventoux. Aucune urgence avant janvier, mais le PPS se fait en ligne et prend 20 min</div></div>
+<div class="kv"><div class="k">RECALAGE APRÈS LE SEMI DE FIN MARS</div><div class="v">Estimations, à affiner avec les montées continues</div></div>
+<div class="kv"><div class="k">Premier recalage : 07/03</div><div class="v">Le chrono de la Boucle Cugeoise, converti en min/km-effort à FC &lt; 170, donne une projection Ventoux plus fiable qu&#x27;un semi plat. On recale donc deux fois : le 07/03 (trail) puis fin mars (route)</div></div>
+<div class="kv"><div class="k">Semi plat &lt; 1h45</div><div class="v">Viser 2h30 à 2h40 au Ventoux</div></div>
+<div class="kv"><div class="k">Semi plat 1h45 à 1h55</div><div class="v">Viser 2h40 à 2h55</div></div>
+<div class="kv"><div class="k">Semi plat &gt; 1h55</div><div class="v">Viser moins de 3h</div></div>
+<div class="kv"><div class="k">1h50 au Ventoux</div><div class="v">Correspond à un semi plat vers 1h18 : hors de portée en 7 mois depuis le niveau actuel</div></div>
+</details>
+<details class="sec"><summary>POINT AU 07/12/2026 (chronos officiels KMS)</summary>
+<div class="kv"><div class="k">Montée de Ste Anne 06/12</div><div class="v">15,2 km, 330 m D+, 1h20:22 à la puce (1h20:01 montre), 11,35 km/h, allure 5:15/km. 195e sur 517 arrivants, 18e sur 41 en M3H. Vainqueur 54:59, 1re femme 1h07:25, temps médian 1h24:38 : tu finis 4 min devant la moitié du peloton, dans le premier tiers</div></div>
+<div class="kv"><div class="k">Éguilles 29/11</div><div class="v">17,9 km, 490 m D+ annoncés (675 m à la montre, dérive barométrique), 1h54, FC moyenne 155 : référence d’endurance, pas un chrono</div></div>
+<div class="kv"><div class="k">FC de la course : le point clé</div><div class="v">FC moyenne 150, pic 164, effet entraînement aérobie 5,0. Tu as suivi la consigne (FC &lt; 160 jusqu&#x27;au km 10) à la lettre : ce chrono n&#x27;est PAS un effort maximal. Deux lectures possibles, qu&#x27;un test seul peut séparer : soit il te reste 5 à 8 % de marge, soit ta FC max réelle est proche de 170 et 150 était déjà du tempo</div></div>
+<div class="kv"><div class="k">Dénivelé montre vs officiel</div><div class="v">530 m à la montre contre 330 m annoncés, pour une amplitude altimétrique de 389 à 682 m : même dérive barométrique qu&#x27;à l&#x27;Éguillienne. On calcule toujours sur le dénivelé de l&#x27;organisateur</div></div>
+<div class="kv"><div class="k">Samedi 05/12</div><div class="v">7,65 km en 47 min, FC 145, D+ 147 m, la veille de la course. Correct mais un peu long : la veille d&#x27;une course, 20 à 30 min suffisent, FC &lt; 140</div></div>
+<div class="kv"><div class="k">Semaine du 30/11 au 06/12</div><div class="v">34,3 km, 978 m D+ montre, 3h13, 4 séances, contre 28 km visés : +23 %. Tu cours plus que le plan, et c&#x27;est la 3e semaine de suite au-dessus. Le risque n&#x27;est pas le chrono, c&#x27;est la blessure en janvier</div></div>
+<div class="kv"><div class="k">Ce que ça vaut en km-effort</div><div class="v">18,5 km-effort en 80 min = 4:21/km-effort, contre 5:00 à l&#x27;Éguillienne sept jours plus tôt. L&#x27;écart n&#x27;est pas que de la forme : l&#x27;Éguillienne était courue en endurance (FC 155) et en terrain de trail, Ste Anne est roulante et courue à bloc. Progression réelle, à quantifier avec les FC du prochain export</div></div>
+<div class="kv"><div class="k">Semi plat équivalent</div><div class="v">1h45 à 1h52 (15,2 km ramenés au plat ≈ 1h18, extrapolation Riegel 1h50 ; corrigé vers le bas parce que la course n&#x27;était pas maximale). Estimation, pas un chrono : le 10 km de Gémenos du 07/02 tranche</div></div>
+<div class="kv"><div class="k">Si le Ventoux était demain</div><div class="v">2h45 à 2h55, contre 2h55 à 3h10 estimés le 01/12. Le bas de la fourchette est le plus probable, justement parce que Ste Anne a été courue à FC 150 : le chrono est une base sous-estimée, pas un plafond</div></div>
+<div class="kv"><div class="k">Projection au 04/07/2027</div><div class="v">2h30 à 2h45 si le plan est suivi et si les zones sont recalées ; &lt; 2h30 reste l&#x27;objectif haut, à confirmer au 10 km du 07/02 puis au semi test de fin mars</div></div>
+<div class="kv"><div class="k">Ton objectif 1h50</div><div class="v">Hors de portée : il demanderait un semi plat vers 1h18, soit plus de 30 min de mieux qu&#x27;aujourd&#x27;hui. Les deux repères restent côte à côte dans le plan</div></div>
+<div class="kv"><div class="k">Volume novembre-décembre</div><div class="v">21 à 30 km et 500 à 1 000 m D+ par semaine, deux courses en deux week-ends : conforme au plan, rien à accélérer</div></div>
+<div class="kv"><div class="k">Challenge des 2 communes</div><div class="v">Éguilles 29/11 + Lambesc 06/12 : tu as couru les deux manches, tu es classé au challenge</div></div>
+<div class="kv"><div class="k">À corriger</div><div class="v">Les sorties « Base » se faisaient trop vite au 01/12 (FC moyenne 144 à 160, effet entraînement Garmin souvent ≥ 4) : rester sous FC 150. À revérifier sur le nouvel export</div></div>
+<div class="kv"><div class="k">FC max : incohérence confirmée</div><div class="v">200 le 29/11, 188 le 17/10, 184 le 10/10 — tous sur des sorties calmes — contre 164 en pic sur une course de 1h20, et maintenant 153 en pic sur 1h24 à la CEINTURE le 13/12. Ce sont bien des artéfacts du capteur optique. Ta FC max réelle n&#x27;est toujours pas connue, mais tout converge vers un chiffre nettement sous 182 : le test du 18/12 puis, idéalement, un test d&#x27;effort chez le cardiologue</div></div>
+<div class="kv"><div class="k">Volume par semaine (montre)</div><div class="v">S45 12 km, S46 30 km, S47 21 km, S48 25 km, S49 34 km. La progression est bonne mais irrégulière : mieux vaut 30 km chaque semaine que 21 puis 34</div></div>
+</details>
+<details class="sec"><summary>OBJECTIFS INTERMÉDIAIRES</summary>
+<div class="kv"><div class="k">Boucle Cugeoise, dim 07/03/2027</div><div class="v">26,5 km, 1 700 m D+ annoncés (1 738 m relevés par RAVIT), Cuges-les-Pins, départ 9h00, barrière d&#x27;arrivée 15h45, 2 ravitos (km 12,1 et km 21,6), ascension du Pic de Bertagne (1 042 m). UTMB index 20K, 1 point ITRA</div></div>
+<div class="kv"><div class="k">Ce que ça représente</div><div class="v">44 km-effort, contre 38 pour le semi du Ventoux : c&#x27;est l&#x27;épreuve la plus dure de ta saison, Ventoux compris. Elle sert de test de volume et de descente, pas de test de vitesse</div></div>
+<div class="kv"><div class="k">Estimation Cugeoise</div><div class="v">3h55 à 4h20 (recalée le 07/12 : 44 km-effort à 5:25-5:55/km-effort, soit ton allure de Ste Anne dégradée d’environ 30 % pour une durée quatre fois plus longue, plus la technicité et 1 738 m de descente). La barrière de 15h45 laisse 6h45 : large</div></div>
+<div class="kv"><div class="k">Matériel obligatoire TSB</div><div class="v">Gobelet, réserve d&#x27;eau d&#x27;au moins 1 L, veste coupe-vent imperméable (K-Way refusé), sifflet, couverture de survie, téléphone chargé. Contrôle au départ : à acheter avant février si tu n&#x27;as pas la veste</div></div>
+<div class="kv"><div class="k">Tour du Vernet, 8-9/05/2027</div><div class="v">Tour complet 35,6 km / 2 400 m D+ : sam matin Cross du Vernet 12 km / 450 m D+ (roulant, boueux), sam après-midi Verticale du Vernet 2,6 km / 800 m D+ (pentes jusqu&#x27;à 45 %), dim matin Trail du Vernet 21 km / 1 150 m D+ jusqu&#x27;à 1 900 m (col de Mariaud, Sommet de la Grisonnière). 150 dossards sur le tour complet, attestation PPS exigée</div></div>
+<div class="kv"><div class="k">Estimation Vernet</div><div class="v">Cross 1h20-1h30, Verticale 1h00-1h15 en marche rapide soutenue, Trail du dimanche 2h45-3h15 : cumul 5h10 à 5h50 (estimations)</div></div>
+<div class="kv"><div class="k">Pourquoi il sert au Ventoux</div><div class="v">L&#x27;étape du dimanche a presque les chiffres du Ventoux (21 km, 1 150 m D+) mais avec de la descente et des jambes de la veille : c&#x27;est la répétition générale, 8 semaines avant. La Verticale est la meilleure séance de force en montée de toute la saison</div></div>
+<div class="kv"><div class="k">Course abandonnée</div><div class="v">Trail des 5 Calanques (09/05) : même week-end que Le Vernet, tu n&#x27;étais pas inscrit, on la retire</div></div>
+</details>
+<details class="sec"><summary>GESTION DE COURSE</summary>
+<div class="kv"><div class="k">Km 0 à 6</div><div class="v">Bédoin → Saint-Estève, 4-5 % : partir PRUDEMMENT, FC &lt; 160</div></div>
+<div class="kv"><div class="k">Km 6 à 15,5</div><div class="v">Forêt à 9-10 % jusqu&#x27;au Chalet Reynard : allure régulière, marche active si la FC dépasse 172</div></div>
+<div class="kv"><div class="k">Km 15,5 à 21,6</div><div class="v">Partie pelée, exposée au vent et au soleil : tout ce qui reste</div></div>
+<div class="kv"><div class="k">Ravitaillement</div><div class="v">Un gel toutes les 30-40 min, boire à chaque ravito ; tester en sortie longue dès mai</div></div>
+</details>
+<details class="sec"><summary>OÙ S&#x27;ENTRAÎNER (distances approximatives)</summary>
+<div class="kv"><div class="k">Col de l&#x27;Espigoulier</div><div class="v">D2 Gémenos → col, ≈ 10 km, ≈ 580 m D+ : la meilleure copie du Ventoux, pour les montées continues</div></div>
+<div class="kv"><div class="k">Col de la Gineste</div><div class="v">D559 Marseille → Cassis, ≈ 4 km à 5-6 % : répétitions, y aller tôt (circulation)</div></div>
+<div class="kv"><div class="k">Route des Crêtes</div><div class="v">Cassis → Cap Canaille, ≈ 6 km de montée régulière ; fermée par fort mistral</div></div>
+<div class="kv"><div class="k">Sentiers</div><div class="v">Calanques (Luminy → Mont Puget), Garlaban, Sainte-Victoire (refuge Cézanne → Croix de Provence)</div></div>
+<div class="kv"><div class="k">Tapis de course</div><div class="v">7 à 10 % d&#x27;inclinaison : simulation la plus fidèle, par mauvais temps</div></div>
+<div class="kv"><div class="k">Mont Ventoux</div><div class="v">À partir de mai (le haut est enneigé ou fermé en hiver) : reco mi-mai et mi-juin</div></div>
+<div class="kv"><div class="k">ZONES</div><div class="v">Voir l&#x27;onglet Zones : les bornes provisoires en bpm, ce qui est prouvé, ce qui est estimé, et le tableau qui recalcule tout dès que tu tapes le résultat du test du 18/12</div></div>
+<div class="kv"><div class="k">RENFORCEMENT</div><div class="v">Voir l&#x27;onglet Renforcement : le bloc genou droit (routine du 29/11), les quatre circuits qui se succèdent avec les phases, les règles de placement dans la semaine et le matériel</div></div>
+<div class="kv"><div class="k">COURSES</div><div class="v">Voir l&#x27;onglet Courses : dates, distances, dénivelés, inscriptions et prix</div></div>
+<div class="kv"><div class="k">SANTÉ</div><div class="v">Test d&#x27;effort chez un cardiologue conseillé cet hiver, vu la hausse de charge. Doublement utile : il sécurise la montée en charge ET il donne enfin ta FC max réelle, que le capteur au poignet est incapable de mesurer. Douleur qui dure plus de 3 jours : on lève le pied et on adapte le plan</div></div>
+</details></section>
+
+</main>
+<nav>
+<button class="on" onclick="go('semaine',this)"><b>▸</b>Semaine</button>
+<button onclick="go('calendrier',this)"><b>▦</b>Plan</button>
+<button onclick="go('zones',this)"><b>♥</b>Zones</button>
+<button onclick="go('renfo',this)"><b>⚡</b>Renfo</button>
+<button onclick="go('courses',this)"><b>⚑</b>Courses</button>
+<button onclick="go('reperes',this)"><b>☰</b>Repères</button>
+</nav>
+<footer>Généré depuis plan_ventoux.py le 14/12/2026 · page privée, non indexée</footer>
+<script>
+function go(id,el){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));if(el)el.classList.add('on');
+window.scrollTo(0,0);localStorage.setItem('onglet',id);}
+function maj(){var v=parseInt(document.getElementById('seuil').value||'0',10);
+localStorage.setItem('seuil',v||'');var z=[['Z1 Récupération',.70,.85],['Z2 Endurance fondamentale',.85,.89],
+['Z3 Tempo',.90,.94],['Z4 Seuil',.95,.99],['Z5 VO2 max',1.00,1.06]];
+var h='';if(v>90){h='<table class="z"><thead><tr><th>Zone</th><th>FC</th><th>% seuil</th></tr></thead><tbody>';
+z.forEach(function(x){h+='<tr><td>'+x[0]+'</td><td class="fc">'+Math.round(v*x[1])+'-'+Math.round(v*x[2])
++'</td><td>'+Math.round(x[1]*100)+'-'+Math.round(x[2]*100)+' %</td></tr>';});
+h+='</tbody></table><p>Reporte ces bornes dans Garmin Connect : Zones de FC, méthode « seuil lactique ». Et corrige la FC max.</p>';}
+else{h='<p>Tape la FC moyenne de tes 20 minutes de test, les zones se calculent ici.</p>';}
+document.getElementById('zseuil').innerHTML=h;}
+window.addEventListener('load',function(){var s=localStorage.getItem('seuil');
+if(s){document.getElementById('seuil').value=s;}maj();
+var o=localStorage.getItem('onglet');if(o&&document.getElementById(o)){
+var i=['semaine','calendrier','zones','renfo','courses','reperes'].indexOf(o);
+if(i>=0)go(o,document.querySelectorAll('nav button')[i]);}
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}});
+</script>
+</body></html>
