@@ -1,5 +1,5 @@
 {
- "maj": "14/12/2026 19:22",
+ "maj": "14/12/2026 21:03",
  "semaines": [
   {
    "sem": 0,
@@ -27,20 +27,29 @@
   },
   {
    "sem": 3,
-   "km": 0,
-   "dp": 0,
+   "km": 0.2,
+   "dp": 74,
    "cible": 35,
    "cible_dp": 700,
-   "charge": 0
+   "charge": 10
   }
  ],
  "charge": {
-  "s7": 289,
-  "s28": 405,
-  "ratio": 0.71
+  "s7": 299,
+  "s28": 499,
+  "ratio": 0.6
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "14/12",
+   "nom": "Marseille Renfo",
+   "km": 0.2,
+   "allure": "—",
+   "fc": 95,
+   "fcmax": 120,
+   "dp": 74
+  },
   {
    "date": "13/12",
    "nom": "Sortie longue FC<150",
@@ -103,25 +112,27 @@
    "fc": 155,
    "fcmax": 200,
    "dp": 675
-  },
-  {
-   "date": "28/11",
-   "nom": "Base",
-   "km": 7.0,
-   "allure": "5:48",
-   "fc": 160,
-   "fcmax": 177,
-   "dp": 307
   }
  ],
  "recup": {
-  "vfc": 41,
+  "vfc": {
+   "date": "2026-12-14",
+   "last_night_avg_ms": 41,
+   "last_night_5min_high_ms": 63,
+   "weekly_avg_ms": 40,
+   "status": "BALANCED",
+   "status_basis": "7-day average",
+   "balanced_range_ms": "35-51",
+   "last_night_vs_range": "within",
+   "reading": "7-day average 40 ms (Balanced); last night 41 ms, within the usual 35-51 ms range",
+   "feedback": "HRV_BALANCED_6"
+  },
   "vfc_etat": "BALANCED",
-  "bb": 67,
-  "rhr": 52,
-  "rhr_moy7": 49,
-  "sommeil": "7:59",
+  "bb": null,
+  "rhr": null,
+  "rhr_moy7": null,
+  "sommeil": null,
   "sommeil_score": 88
  },
- "lecture": "Lundi 14/12 : renforcement fait (circuit Fondations, 20 min) — la semaine 3 du bloc genou s'ouvre aujourd'hui. Charge 7 j encore tirée par la sortie longue du 13/12 ; VFC 41 ms (équilibrée), Body Battery 67, FC repos 52. Rien ne s'oppose au footing de mardi ni à l'ajout facile de mercredi. Toute la semaine est construite pour une seule chose : le test de seuil de vendredi 18/12 sur jambes fraîches."
+ "lecture": "Semaine du 7 au 13/12 : 21,3 km et 474 m D+ pour 27 km et 600 m cibles (79 %), soit un déficit de 5,7 km déjà accepté ; la sortie longue de dimanche (14,2 km, 5:56/km, FC ceinture 145 moy / 155 max) tient la consigne < 150 mais reste dans le haut de Z3 (136-148), tout comme le footing de mardi (7,1 km, 6:19/km, FC 141) : aucune séance n'a encore tourné en Z2 (122-136), à surveiller avant le test de seuil. Récupération correcte : VFC 41 ms (fourchette 35-51), Body Battery 66 au réveil, sommeil 7h59 (score 88), FC de repos 52 contre 49 en moyenne sur 7 jours (+3, effet de la sortie longue). Renfo du 14/12 enregistré (33 min, FC moy 95) ; la semaine 3 monte à 35 km, soit +64 % sur les 21,3 km de la semaine passée, donc aucune intensité en plus."
 }
