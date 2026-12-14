@@ -1,0 +1,127 @@
+{
+ "maj": "14/12/2026 12:51",
+ "semaines": [
+  {
+   "sem": 0,
+   "km": 24.9,
+   "dp": 982,
+   "cible": 26,
+   "cible_dp": 550,
+   "charge": 616
+  },
+  {
+   "sem": 1,
+   "km": 34.4,
+   "dp": 978,
+   "cible": 28,
+   "cible_dp": 500,
+   "charge": 717
+  },
+  {
+   "sem": 2,
+   "km": 21.3,
+   "dp": 474,
+   "cible": 27,
+   "cible_dp": 600,
+   "charge": 289
+  },
+  {
+   "sem": 3,
+   "km": 0,
+   "dp": 0,
+   "cible": 35,
+   "cible_dp": 700,
+   "charge": 0
+  }
+ ],
+ "charge": {
+  "s7": 289,
+  "s28": 444,
+  "ratio": 0.65
+ },
+ "vo2max": 48.0,
+ "activites": [
+  {
+   "date": "13/12",
+   "nom": "Sortie longue FC<150",
+   "km": 14.2,
+   "allure": "5:56",
+   "fc": 145,
+   "fcmax": 155,
+   "dp": 279
+  },
+  {
+   "date": "08/12",
+   "nom": "Base",
+   "km": 7.1,
+   "allure": "6:19",
+   "fc": 141,
+   "fcmax": 152,
+   "dp": 195
+  },
+  {
+   "date": "06/12",
+   "nom": "Lambesc Trail",
+   "km": 15.2,
+   "allure": "5:15",
+   "fc": 150,
+   "fcmax": 164,
+   "dp": 530
+  },
+  {
+   "date": "05/12",
+   "nom": "Récupération",
+   "km": 7.7,
+   "allure": "6:12",
+   "fc": 145,
+   "fcmax": 158,
+   "dp": 147
+  },
+  {
+   "date": "02/12",
+   "nom": "Base",
+   "km": 5.8,
+   "allure": "5:46",
+   "fc": 141,
+   "fcmax": 152,
+   "dp": 161
+  },
+  {
+   "date": "01/12",
+   "nom": "Récupération",
+   "km": 5.7,
+   "allure": "5:45",
+   "fc": 137,
+   "fcmax": 166,
+   "dp": 140
+  },
+  {
+   "date": "29/11",
+   "nom": "Éguilles Trail",
+   "km": 17.9,
+   "allure": "6:25",
+   "fc": 155,
+   "fcmax": 200,
+   "dp": 675
+  },
+  {
+   "date": "28/11",
+   "nom": "Base",
+   "km": 7.0,
+   "allure": "5:48",
+   "fc": 160,
+   "fcmax": 177,
+   "dp": 307
+  }
+ ],
+ "recup": {
+  "vfc": 41,
+  "vfc_etat": "BALANCED",
+  "bb": 67,
+  "rhr": 52,
+  "rhr_moy7": 49,
+  "sommeil": "7:59",
+  "sommeil_score": 88
+ },
+ "lecture": "Semaine passée : 21,3 km et 474 m D+ pour 27 km et 600 m visés. La séance de côtes du vendredi 11/12 n'a pas été faite, et elle ne se rattrape pas.\nLa sortie du 13/12 est la séance de référence : 14,2 km à 5:56/km, FC 145 de moyenne à la ceinture, pic à 153. Mais l'allure est passée de 5:24/km sur les 30 premières minutes à 6:40/km sur les 30 dernières, à FC quasi constante : 24 % d'allure perdue. Ce n'était pas une sortie d'endurance, c'était du tempo.\nCharge et récupération correctes au 14/12 : VFC 41 ms en zone équilibrée, Body Battery 67, FC de repos 52 contre 49 de moyenne.\nObjectif de la semaine : tenir 35 km sans forcer et arriver frais au test de seuil du vendredi 18/12, qui donnera les vraies zones."
+}
