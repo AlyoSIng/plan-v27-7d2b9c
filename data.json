@@ -1,5 +1,5 @@
 {
- "maj": "14/12/2026 21:30",
+ "maj": "15/12/2026 17:38",
  "semaines": [
   {
    "sem": 0,
@@ -27,20 +27,29 @@
   },
   {
    "sem": 3,
-   "km": 0,
-   "dp": 0,
+   "km": 0.2,
+   "dp": 74,
    "cible": 35,
    "cible_dp": 700,
-   "charge": 0
+   "charge": 10
   }
  ],
  "charge": {
-  "s7": 289,
-  "s28": 405,
-  "ratio": 0.71
+  "s7": 210,
+  "s28": 408,
+  "ratio": 0.51
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "14/12",
+   "nom": "Marseille Renfo",
+   "km": 0.2,
+   "allure": "—",
+   "fc": 95,
+   "fcmax": 120,
+   "dp": 74
+  },
   {
    "date": "13/12",
    "nom": "Sortie longue FC<150",
@@ -103,25 +112,16 @@
    "fc": 155,
    "fcmax": 200,
    "dp": 675
-  },
-  {
-   "date": "28/11",
-   "nom": "Base",
-   "km": 7.0,
-   "allure": "5:48",
-   "fc": 160,
-   "fcmax": 177,
-   "dp": 307
   }
  ],
  "recup": {
-  "vfc": 41,
+  "vfc": 49,
   "vfc_etat": "BALANCED",
-  "bb": 67,
-  "rhr": 52,
+  "bb": 57,
+  "rhr": 47,
   "rhr_moy7": 49,
-  "sommeil": "7:59",
-  "sommeil_score": 88
+  "sommeil": "7:21",
+  "sommeil_score": 84
  },
- "lecture": "Correction du 14/12 au soir, après ton retour sur le profil de dimanche : vérification seconde par seconde du fichier FIT. Tu as raison sur le relief — la 1re demi-heure descend en net (-0,9 %, D+66/D-118) et la dernière monte (+0,9 %, D+61/D-23) — mais le relief n'explique qu'un tiers du ralentissement. Allure corrigée de la pente : 5:27/km puis 6:18/km, soit +51 s/km de dérive réelle, avec la FC qui passe de 141 à 147 et 62 % du temps au-dessus de 146 bpm sur une sortie annoncée FC<150. Renforcement du lundi 14/12 fait (circuit Fondations, 20 min) : la semaine 3 du bloc genou s'ouvre. Charge 7 j 289 contre 405 de moyenne 4 semaines, VFC 41 ms équilibrée, Body Battery 67, FC repos 52. Rien ne s'oppose au footing de mardi ni à l'ajout facile de mercredi. Tout converge vers vendredi 18/12 : le test de seuil est le seul moyen de savoir si 145 bpm est ton endurance ou déjà ton tempo."
+ "lecture": "Mise à jour du 15/12 : tu es INSCRIT au Grand Trail du Garlaban, 13 km, dimanche 21 mars à 9h30 à Roquevaire (650 m D+ annoncés, 750 m sur la fiche Sportips, 18 €). La course passe de « à trancher » à ferme : la semaine S16 devient une semaine de mini-affûtage (mardi footing, jeudi repos, vendredi 30 min de déverrouillage) et la semaine suivante perd son bloc de seuil du mardi, parce que le test chrono de fin mars se court sur des jambes fraîches. Estimation Garlaban : 1h35 à 1h50. Il reste UNE chose à faire de ton côté : joindre ton PPS sur Sportips (le même servira pour Gémenos, la Cugeoise et le Ventoux). Récupération du 15/12 : sommeil 7h21 score 84, VFC 49 ms dans ta fourchette 35-51, FC de repos 47 contre 49 de moyenne, Body Battery 100 au réveil. Tout est vert, et c'est le TEST DE SEUIL de vendredi 18/12 que protège cette semaine : c'est lui qui recale toutes tes zones."
 }
