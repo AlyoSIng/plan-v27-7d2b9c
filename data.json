@@ -1,5 +1,5 @@
 {
- "maj": "15/12/2026 21:02",
+ "maj": "16/12/2026 21:04",
  "semaines": [
   {
    "sem": 0,
@@ -115,13 +115,13 @@
   }
  ],
  "recup": {
-  "vfc": 49,
+  "vfc": 35,
   "vfc_etat": "BALANCED",
-  "bb": 44,
-  "rhr": 47,
-  "rhr_moy7": 49,
-  "sommeil": "7:21",
-  "sommeil_score": 84
+  "bb": 48,
+  "rhr": 53,
+  "rhr_moy7": 50,
+  "sommeil": "5:56",
+  "sommeil_score": 47
  },
- "lecture": "Semaine 2 (7-13/12) : 21,3 km et 474 m D+ contre 27 km / 600 cibles, soit 79 % du volume, en deux sorties seulement. La sortie longue de dimanche (14,2 km, 5:56/km, FC ceinture 145 moyenne, 155 max, D+ 279) tient la borne de 150 mais sa moyenne tombe dans la zone tempo 136-148, pas en endurance Z2 (122-136). Semaine 3 : 0,2 km et 74 m D+ pour 35 km / 700 visés, seul le renfo de lundi est enregistré à la synchro de 19h41, le volume reste à construire sans rattrapage. Récup au vert : VFC 49 ms (moyenne 7 j 40, fourchette 35-51), Body Battery 100 au réveil puis 44 ce soir, FC repos 47 contre 49 de moyenne, sommeil 7h21 score 84."
+ "lecture": "Semaine du 8 au 14/12 : 21,3 km et 474 m D+ pour 27 km et 600 m visés (79 %), sortie longue de dimanche à 14,2 km, 5:56/km, FC ceinture 145 moyenne (max 155) : au-dessus de la Z2 (122-136), en plein tempo (136-148), donc pas une vraie endurance. Semaine en cours : 0,2 km sur 35 visés, seule trace un renfo lundi ; rien depuis dimanche. Récup limite : VFC 35 ms (bas de la fourchette 35-51, moyenne 7 j 38), Body Battery 48 au réveil, FC repos 53 contre 50 en moyenne 7 j, sommeil 5 h 56 score 47 (coucher 1 h 26) : mardi sans séance, mais il faut dormir avant de juger la suite."
 }
