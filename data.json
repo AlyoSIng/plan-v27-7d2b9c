@@ -1,5 +1,5 @@
 {
- "maj": "17/12/2026 16:40",
+ "maj": "17/12/2026 21:03",
  "semaines": [
   {
    "sem": 0,
@@ -36,8 +36,8 @@
  ],
  "charge": {
   "s7": 383,
-  "s28": 451,
-  "ratio": 0.85
+  "s28": 542,
+  "ratio": 0.71
  },
  "vo2max": 48.0,
  "activites": [
@@ -117,11 +117,11 @@
  "recup": {
   "vfc": 40,
   "vfc_etat": "BALANCED",
-  "bb": 28,
+  "bb": 19,
   "rhr": 53,
   "rhr_moy7": 50,
   "sommeil": "7:11",
   "sommeil_score": 75
  },
- "lecture": "Sortie du jeudi 17/12 : 7,32 km en 46:59 (6:25/km, 165 m D+). La FC affichée (160 moy / 182 max) est à jeter : aucun capteur ANT+ dans le fichier FIT, donc poignet seul, et la trace décroche — 172 bpm à 7:14/km contre 167 à 5:39/km. Ton ressenti de facilité colle aux 143 bpm des 20 premières minutes. Récup : sommeil 7h11 (score 75), VFC 40 ms dans la fourchette 35-51, FC repos 53 contre 50 de moyenne. Demain, TEST DE SEUIL maintenu, à la CEINTURE : c'est la séance que toute la semaine protège."
+ "lecture": "Semaine en cours (14-20/12) : 7,5 km et 239 m D+ à jeudi soir, contre 35 km / 700 m D+ ciblés ; même avec le week-end, le déficit sera net et ne se rattrape pas. Sortie du 17/12 : 7,32 km à 6:25/km, 165 m D+, FC poignet 160 moy (pas de ceinture, max 182 = artéfact, donc FC inexploitable) ; référence de la semaine : sortie longue du 13/12, 14,2 km à 5:56/km, FC 145 moy / 155 max. Récup : VFC 40 ms (fourchette 35-51, équilibrée), FC repos 53 contre 50 de moyenne 7 j, sommeil 7h11 (score 75), Body Battery 72 au réveil, 19 ce soir. Test de seuil de vendredi : ceinture obligatoire, sinon le chiffre est inutilisable."
 }
