@@ -1,5 +1,5 @@
 {
- "maj": "16/12/2026 21:04",
+ "maj": "17/12/2026 16:40",
  "semaines": [
   {
    "sem": 0,
@@ -27,20 +27,29 @@
   },
   {
    "sem": 3,
-   "km": 0.2,
-   "dp": 74,
+   "km": 7.5,
+   "dp": 239,
    "cible": 35,
    "cible_dp": 700,
-   "charge": 10
+   "charge": 183
   }
  ],
  "charge": {
-  "s7": 210,
-  "s28": 499,
-  "ratio": 0.42
+  "s7": 383,
+  "s28": 451,
+  "ratio": 0.85
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "17/12",
+   "nom": "Marseille Course à pied",
+   "km": 7.3,
+   "allure": "6:25",
+   "fc": 160,
+   "fcmax": 182,
+   "dp": 165
+  },
   {
    "date": "14/12",
    "nom": "Marseille Renfo",
@@ -103,25 +112,16 @@
    "fc": 137,
    "fcmax": 166,
    "dp": 140
-  },
-  {
-   "date": "29/11",
-   "nom": "Éguilles Trail",
-   "km": 17.9,
-   "allure": "6:25",
-   "fc": 155,
-   "fcmax": 200,
-   "dp": 675
   }
  ],
  "recup": {
-  "vfc": 35,
+  "vfc": 40,
   "vfc_etat": "BALANCED",
-  "bb": 48,
+  "bb": 28,
   "rhr": 53,
   "rhr_moy7": 50,
-  "sommeil": "5:56",
-  "sommeil_score": 47
+  "sommeil": "7:11",
+  "sommeil_score": 75
  },
- "lecture": "Semaine du 8 au 14/12 : 21,3 km et 474 m D+ pour 27 km et 600 m visés (79 %), sortie longue de dimanche à 14,2 km, 5:56/km, FC ceinture 145 moyenne (max 155) : au-dessus de la Z2 (122-136), en plein tempo (136-148), donc pas une vraie endurance. Semaine en cours : 0,2 km sur 35 visés, seule trace un renfo lundi ; rien depuis dimanche. Récup limite : VFC 35 ms (bas de la fourchette 35-51, moyenne 7 j 38), Body Battery 48 au réveil, FC repos 53 contre 50 en moyenne 7 j, sommeil 5 h 56 score 47 (coucher 1 h 26) : mardi sans séance, mais il faut dormir avant de juger la suite."
+ "lecture": "Sortie du jeudi 17/12 : 7,32 km en 46:59 (6:25/km, 165 m D+). La FC affichée (160 moy / 182 max) est à jeter : aucun capteur ANT+ dans le fichier FIT, donc poignet seul, et la trace décroche — 172 bpm à 7:14/km contre 167 à 5:39/km. Ton ressenti de facilité colle aux 143 bpm des 20 premières minutes. Récup : sommeil 7h11 (score 75), VFC 40 ms dans la fourchette 35-51, FC repos 53 contre 50 de moyenne. Demain, TEST DE SEUIL maintenu, à la CEINTURE : c'est la séance que toute la semaine protège."
 }
