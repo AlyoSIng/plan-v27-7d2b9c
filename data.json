@@ -1,5 +1,5 @@
 {
- "maj": "21/12/2026 19:09",
+ "maj": "21/12/2026 19:16",
  "semaines": [
   {
    "sem": 0,
@@ -37,8 +37,8 @@
    "sem": 4,
    "km": 0,
    "dp": 0,
-   "cible": 16,
-   "cible_dp": 250,
+   "cible": 11,
+   "cible_dp": 150,
    "charge": 0
   }
  ],
@@ -131,5 +131,5 @@
   "sommeil": "7:50",
   "sommeil_score": 88
  },
- "lecture": "Contracture du mollet dimanche 20/12 : le test de seuil s'est arrêté après 5 min 43 d'effort (1 210 m à 4:43/km, FC 144 → 172 à la ceinture). Repos lundi et mardi, reprise conditionnelle mercredi 23/12 (30 min très facile, plat, FC < 140) seulement si la marche est indolore, qu'aucun point dur ne se palpe et que 10 montées sur la pointe d'un pied passent sans douleur. Récup du jour correcte : VFC 41 ms (équilibrée, moyenne 40), FC repos 50, Body Battery 71, sommeil 7h50 noté 88 — ce n'est pas le cardio qui limite, c'est le muscle. Le test de seuil est reporté au vendredi 01/01 et les côtes ne reviennent qu'en S6 : la semaine protège la reprise, pas le chrono."
+ "lecture": "Correction du 21/12 au soir : la contracture avait déjà démarré AVANT la séance de dimanche, tu as couru dessus. Le fichier te donne raison — la FC plafonne à 165 pendant que l'allure chute de 4:20 à 5:18/km, et tes 30 dernières secondes sont les plus rapides de la séance (4:03/km à 171 bpm) : le ralenti était mécanique, pas cardio. Conséquence : ce n'est plus un délai de 3-7 jours mais 10 à 14. Repos complet jusqu'au jeudi 24/12, kiné cette semaine (pas « si ça persiste »), reprise conditionnelle vendredi 25/12 sous quatre feux verts, 45 min maximum dimanche. Test de seuil du 01/01 conditionnel. La Cugeoise est à dix semaines : deux semaines perdues sur un test ne coûtent rien, six semaines perdues sur une déchirure coûtent la course."
 }
