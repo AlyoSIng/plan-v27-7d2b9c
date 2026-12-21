@@ -1,13 +1,13 @@
 {
- "maj": "17/12/2026 21:03",
+ "maj": "21/12/2026 19:09",
  "semaines": [
   {
    "sem": 0,
-   "km": 24.9,
-   "dp": 982,
+   "km": 0,
+   "dp": 0,
    "cible": 26,
    "cible_dp": 550,
-   "charge": 616
+   "charge": 0
   },
   {
    "sem": 1,
@@ -27,20 +27,37 @@
   },
   {
    "sem": 3,
-   "km": 7.5,
-   "dp": 239,
+   "km": 12.4,
+   "dp": 342,
    "cible": 35,
    "cible_dp": 700,
-   "charge": 183
+   "charge": 297
+  },
+  {
+   "sem": 4,
+   "km": 0,
+   "dp": 0,
+   "cible": 16,
+   "cible_dp": 250,
+   "charge": 0
   }
  ],
  "charge": {
-  "s7": 383,
-  "s28": 542,
-  "ratio": 0.71
+  "s7": 287,
+  "s28": 325,
+  "ratio": 0.88
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "20/12",
+   "nom": "Marseille Course à pied",
+   "km": 4.9,
+   "allure": "5:50",
+   "fc": 134,
+   "fcmax": 173,
+   "dp": 103
+  },
   {
    "date": "17/12",
    "nom": "Marseille Course à pied",
@@ -103,25 +120,16 @@
    "fc": 141,
    "fcmax": 152,
    "dp": 161
-  },
-  {
-   "date": "01/12",
-   "nom": "Récupération",
-   "km": 5.7,
-   "allure": "5:45",
-   "fc": 137,
-   "fcmax": 166,
-   "dp": 140
   }
  ],
  "recup": {
-  "vfc": 40,
+  "vfc": 41,
   "vfc_etat": "BALANCED",
-  "bb": 19,
-  "rhr": 53,
-  "rhr_moy7": 50,
-  "sommeil": "7:11",
-  "sommeil_score": 75
+  "bb": 71,
+  "rhr": 50,
+  "rhr_moy7": 51,
+  "sommeil": "7:50",
+  "sommeil_score": 88
  },
- "lecture": "Semaine en cours (14-20/12) : 7,5 km et 239 m D+ à jeudi soir, contre 35 km / 700 m D+ ciblés ; même avec le week-end, le déficit sera net et ne se rattrape pas. Sortie du 17/12 : 7,32 km à 6:25/km, 165 m D+, FC poignet 160 moy (pas de ceinture, max 182 = artéfact, donc FC inexploitable) ; référence de la semaine : sortie longue du 13/12, 14,2 km à 5:56/km, FC 145 moy / 155 max. Récup : VFC 40 ms (fourchette 35-51, équilibrée), FC repos 53 contre 50 de moyenne 7 j, sommeil 7h11 (score 75), Body Battery 72 au réveil, 19 ce soir. Test de seuil de vendredi : ceinture obligatoire, sinon le chiffre est inutilisable."
+ "lecture": "Contracture du mollet dimanche 20/12 : le test de seuil s'est arrêté après 5 min 43 d'effort (1 210 m à 4:43/km, FC 144 → 172 à la ceinture). Repos lundi et mardi, reprise conditionnelle mercredi 23/12 (30 min très facile, plat, FC < 140) seulement si la marche est indolore, qu'aucun point dur ne se palpe et que 10 montées sur la pointe d'un pied passent sans douleur. Récup du jour correcte : VFC 41 ms (équilibrée, moyenne 40), FC repos 50, Body Battery 71, sommeil 7h50 noté 88 — ce n'est pas le cardio qui limite, c'est le muscle. Le test de seuil est reporté au vendredi 01/01 et les côtes ne reviennent qu'en S6 : la semaine protège la reprise, pas le chrono."
 }
