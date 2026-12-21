@@ -1,5 +1,5 @@
 {
- "maj": "21/12/2026 19:16",
+ "maj": "21/12/2026 19:26",
  "semaines": [
   {
    "sem": 0,
@@ -37,8 +37,8 @@
    "sem": 4,
    "km": 0,
    "dp": 0,
-   "cible": 11,
-   "cible_dp": 150,
+   "cible": 16,
+   "cible_dp": 250,
    "charge": 0
   }
  ],
@@ -131,5 +131,5 @@
   "sommeil": "7:50",
   "sommeil_score": 88
  },
- "lecture": "Correction du 21/12 au soir : la contracture avait déjà démarré AVANT la séance de dimanche, tu as couru dessus. Le fichier te donne raison — la FC plafonne à 165 pendant que l'allure chute de 4:20 à 5:18/km, et tes 30 dernières secondes sont les plus rapides de la séance (4:03/km à 171 bpm) : le ralenti était mécanique, pas cardio. Conséquence : ce n'est plus un délai de 3-7 jours mais 10 à 14. Repos complet jusqu'au jeudi 24/12, kiné cette semaine (pas « si ça persiste »), reprise conditionnelle vendredi 25/12 sous quatre feux verts, 45 min maximum dimanche. Test de seuil du 01/01 conditionnel. La Cugeoise est à dix semaines : deux semaines perdues sur un test ne coûtent rien, six semaines perdues sur une déchirure coûtent la course."
+ "lecture": "Précision du 21/12 : la gêne au mollet est apparue le dimanche matin même, rien les jours d'avant. C'est donc une contracture aiguë classique (3 à 7 jours), pas un muscle chargé depuis une semaine — je détends le protocole. Repos complet lundi et mardi, reprise conditionnelle mercredi 23/12 (30 min très facile, plat, FC < 140) sous quatre feux verts le matin même : marche et escaliers indolores, aucun point dur à la palpation, 10 montées sur la pointe d'un seul pied sans douleur, aucune raideur au réveil. Vendredi 40 min si mercredi est propre, dimanche 1h00 maximum, zéro côte et zéro ligne droite jusqu'au 29/12. Kiné seulement si la douleur tient jusqu'au samedi 26, si un point dur précis se palpe, ou si ça récidive à la reprise. Test de seuil le vendredi 01/01, conditionné au mardi 29 sans gêne. La leçon à garder : une gêne présente au réveil annule la séance du jour, surtout une séance de mesure — un test se reporte sans rien coûter, un mollet non."
 }
