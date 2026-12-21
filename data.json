@@ -1,13 +1,13 @@
 {
- "maj": "21/12/2026 19:26",
+ "maj": "21/12/2026 21:01",
  "semaines": [
   {
    "sem": 0,
-   "km": 0,
-   "dp": 0,
+   "km": 24.9,
+   "dp": 982,
    "cible": 26,
    "cible_dp": 550,
-   "charge": 0
+   "charge": 616
   },
   {
    "sem": 1,
@@ -44,8 +44,8 @@
  ],
  "charge": {
   "s7": 287,
-  "s28": 325,
-  "ratio": 0.88
+  "s28": 479,
+  "ratio": 0.6
  },
  "vo2max": 48.0,
  "activites": [
@@ -125,11 +125,11 @@
  "recup": {
   "vfc": 41,
   "vfc_etat": "BALANCED",
-  "bb": 71,
+  "bb": 53,
   "rhr": 50,
   "rhr_moy7": 51,
   "sommeil": "7:50",
   "sommeil_score": 88
  },
- "lecture": "Précision du 21/12 : la gêne au mollet est apparue le dimanche matin même, rien les jours d'avant. C'est donc une contracture aiguë classique (3 à 7 jours), pas un muscle chargé depuis une semaine — je détends le protocole. Repos complet lundi et mardi, reprise conditionnelle mercredi 23/12 (30 min très facile, plat, FC < 140) sous quatre feux verts le matin même : marche et escaliers indolores, aucun point dur à la palpation, 10 montées sur la pointe d'un seul pied sans douleur, aucune raideur au réveil. Vendredi 40 min si mercredi est propre, dimanche 1h00 maximum, zéro côte et zéro ligne droite jusqu'au 29/12. Kiné seulement si la douleur tient jusqu'au samedi 26, si un point dur précis se palpe, ou si ça récidive à la reprise. Test de seuil le vendredi 01/01, conditionné au mardi 29 sans gêne. La leçon à garder : une gêne présente au réveil annule la séance du jour, surtout une séance de mesure — un test se reporte sans rien coûter, un mollet non."
+ "lecture": "Semaine du 14 au 20/12 : 12,3 km et 268 m D+ réalisés contre 35 km et 700 m visés (35 %), écart assumé après la contracture. Le test du 20/12 s'arrête après 4,9 km à 5:50/km, FC moyenne 134 : l'échauffement tient dans la Z2 haute, mais l'effort mesuré à la ceinture a atteint 172-173, allure irrégulière, donc inexploitable pour le seuil. Récupération correcte : VFC 41 ms (7 j 40, plage 35-50), FC de repos 50 (51 sur 7 j), sommeil 7 h 50 score 88, Body Battery 79 au réveil puis 53 ce soir. Aucune course depuis le 20/12 : repos lundi-mardi, reprise conditionnelle mercredi sous FC 140."
 }
