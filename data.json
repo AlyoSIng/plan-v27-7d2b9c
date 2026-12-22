@@ -1,5 +1,5 @@
 {
- "maj": "21/12/2026 21:01",
+ "maj": "22/12/2026 21:02",
  "semaines": [
   {
    "sem": 0,
@@ -123,13 +123,13 @@
   }
  ],
  "recup": {
-  "vfc": 41,
+  "vfc": 43,
   "vfc_etat": "BALANCED",
-  "bb": 53,
-  "rhr": 50,
+  "bb": 88,
+  "rhr": 48,
   "rhr_moy7": 51,
-  "sommeil": "7:50",
-  "sommeil_score": 88
+  "sommeil": "5:55",
+  "sommeil_score": 74
  },
- "lecture": "Semaine du 14 au 20/12 : 12,3 km et 268 m D+ réalisés contre 35 km et 700 m visés (35 %), écart assumé après la contracture. Le test du 20/12 s'arrête après 4,9 km à 5:50/km, FC moyenne 134 : l'échauffement tient dans la Z2 haute, mais l'effort mesuré à la ceinture a atteint 172-173, allure irrégulière, donc inexploitable pour le seuil. Récupération correcte : VFC 41 ms (7 j 40, plage 35-50), FC de repos 50 (51 sur 7 j), sommeil 7 h 50 score 88, Body Battery 79 au réveil puis 53 ce soir. Aucune course depuis le 20/12 : repos lundi-mardi, reprise conditionnelle mercredi sous FC 140."
+ "lecture": "Semaine du 15 au 21 déc. : 12,3 km pour 268 m D+ en 2 sorties, contre 21,6 km la semaine précédente (sortie longue de 14,2 km à 5:56, FC moy. 145). Le 17 déc. (7,3 km à 6:25, FC moy. 160) était trop intense pour une séance de base : 24 min en Z5. Le 20 déc. (4,9 km à 5:50, FC moy. 134) est resté en endurance. Récupération correcte : VFC 43 ms (moy. 7 j 39, équilibrée), Body Battery 86 au réveil, FC repos 48 contre 51 sur 7 jours, mais sommeil court (5h55, score 74)."
 }
