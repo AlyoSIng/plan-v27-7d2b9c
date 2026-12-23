@@ -1,5 +1,5 @@
 {
- "maj": "22/12/2026 21:02",
+ "maj": "23/12/2026 21:02",
  "semaines": [
   {
    "sem": 0,
@@ -123,13 +123,13 @@
   }
  ],
  "recup": {
-  "vfc": 43,
+  "vfc": 42,
   "vfc_etat": "BALANCED",
-  "bb": 88,
-  "rhr": 48,
+  "bb": 20,
+  "rhr": 54,
   "rhr_moy7": 51,
-  "sommeil": "5:55",
-  "sommeil_score": 74
+  "sommeil": "7:03",
+  "sommeil_score": 79
  },
- "lecture": "Semaine du 15 au 21 déc. : 12,3 km pour 268 m D+ en 2 sorties, contre 21,6 km la semaine précédente (sortie longue de 14,2 km à 5:56, FC moy. 145). Le 17 déc. (7,3 km à 6:25, FC moy. 160) était trop intense pour une séance de base : 24 min en Z5. Le 20 déc. (4,9 km à 5:50, FC moy. 134) est resté en endurance. Récupération correcte : VFC 43 ms (moy. 7 j 39, équilibrée), Body Battery 86 au réveil, FC repos 48 contre 51 sur 7 jours, mais sommeil court (5h55, score 74)."
+ "lecture": "Semaine 14-20/12 : 12,2 km et 268 m D+ pour 35 km et 700 m visés, écart assumé après la contracture du mollet ; semaine en cours 0 km à ce jour pour 16 km / 250 m D+ de cible, repos lundi-mardi respecté. Qualité : la sortie du 17/12 (7,3 km à 6:25, FC moy 160, bien au-dessus de Z3 136-148) était trop dure pour du footing, celle du 20/12 (4,9 km à 5:50, FC moy 134, D+ 103) est enfin en Z2. Récupération : VFC 42 ms (équilibrée, plage 35-50), mais FC repos 54 contre 51 en moyenne 7 j et Body Battery 69 au réveil, 20 ce soir (synchro 18h22), sommeil 7h03, score 79 : récupération correcte, pas de marge pour forcer la reprise."
 }
