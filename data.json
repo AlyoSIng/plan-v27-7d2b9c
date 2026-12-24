@@ -1,5 +1,5 @@
 {
- "maj": "23/12/2026 21:02",
+ "maj": "24/12/2026 21:01",
  "semaines": [
   {
    "sem": 0,
@@ -43,15 +43,15 @@
   }
  ],
  "charge": {
-  "s7": 287,
+  "s7": 114,
   "s28": 479,
-  "ratio": 0.6
+  "ratio": 0.24
  },
  "vo2max": 48.0,
  "activites": [
   {
    "date": "20/12",
-   "nom": "Marseille Course à pied",
+   "nom": "Séance",
    "km": 4.9,
    "allure": "5:50",
    "fc": 134,
@@ -60,7 +60,7 @@
   },
   {
    "date": "17/12",
-   "nom": "Marseille Course à pied",
+   "nom": "Séance",
    "km": 7.3,
    "allure": "6:25",
    "fc": 160,
@@ -69,7 +69,7 @@
   },
   {
    "date": "14/12",
-   "nom": "Marseille Renfo",
+   "nom": "Séance",
    "km": 0.2,
    "allure": "—",
    "fc": 95,
@@ -78,7 +78,7 @@
   },
   {
    "date": "13/12",
-   "nom": "Sortie longue FC<150",
+   "nom": "Séance",
    "km": 14.2,
    "allure": "5:56",
    "fc": 145,
@@ -87,7 +87,7 @@
   },
   {
    "date": "08/12",
-   "nom": "Base",
+   "nom": "Séance",
    "km": 7.1,
    "allure": "6:19",
    "fc": 141,
@@ -96,7 +96,7 @@
   },
   {
    "date": "06/12",
-   "nom": "Lambesc Trail",
+   "nom": "Séance",
    "km": 15.2,
    "allure": "5:15",
    "fc": 150,
@@ -105,7 +105,7 @@
   },
   {
    "date": "05/12",
-   "nom": "Récupération",
+   "nom": "Séance",
    "km": 7.7,
    "allure": "6:12",
    "fc": 145,
@@ -114,7 +114,7 @@
   },
   {
    "date": "02/12",
-   "nom": "Base",
+   "nom": "Séance",
    "km": 5.8,
    "allure": "5:46",
    "fc": 141,
@@ -123,13 +123,13 @@
   }
  ],
  "recup": {
-  "vfc": 42,
+  "vfc": 34,
   "vfc_etat": "BALANCED",
-  "bb": 20,
-  "rhr": 54,
+  "bb": 21,
+  "rhr": 55,
   "rhr_moy7": 51,
-  "sommeil": "7:03",
-  "sommeil_score": 79
+  "sommeil": "6:58",
+  "sommeil_score": 72
  },
- "lecture": "Semaine 14-20/12 : 12,2 km et 268 m D+ pour 35 km et 700 m visés, écart assumé après la contracture du mollet ; semaine en cours 0 km à ce jour pour 16 km / 250 m D+ de cible, repos lundi-mardi respecté. Qualité : la sortie du 17/12 (7,3 km à 6:25, FC moy 160, bien au-dessus de Z3 136-148) était trop dure pour du footing, celle du 20/12 (4,9 km à 5:50, FC moy 134, D+ 103) est enfin en Z2. Récupération : VFC 42 ms (équilibrée, plage 35-50), mais FC repos 54 contre 51 en moyenne 7 j et Body Battery 69 au réveil, 20 ce soir (synchro 18h22), sommeil 7h03, score 79 : récupération correcte, pas de marge pour forcer la reprise."
+ "lecture": "Semaine du 21/12 (allégée Noël, 21 km / 450 m D+ visés) : 0 km couru à jeudi soir, il reste vendredi à dimanche pour en sauver l'essentiel. Semaine précédente : 12,5 km en 2 sorties, dont celle du 17/12 à 160 bpm de moyenne pour 6:25/km, 37 min en Z4-Z5 : bien trop dur pour un footing ; la sortie du 20/12 (4,9 km, 5:50/km, 134 bpm) est dans le cadre. Récupération moyenne : VFC 34 ms (moyenne 7 j 39, sous la zone 35-50), FC repos 55 contre 51 en moyenne, Body Battery 47 au réveil puis 21 à 18h25, sommeil 6h58 (score 72) : pas d'intensité tant que la VFC n'est pas remontée."
 }
