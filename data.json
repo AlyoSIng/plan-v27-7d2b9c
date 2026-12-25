@@ -1,5 +1,5 @@
 {
- "maj": "24/12/2026 21:01",
+ "maj": "25/12/2026 21:02",
  "semaines": [
   {
    "sem": 0,
@@ -51,7 +51,7 @@
  "activites": [
   {
    "date": "20/12",
-   "nom": "Séance",
+   "nom": "Marseille Course à pied",
    "km": 4.9,
    "allure": "5:50",
    "fc": 134,
@@ -60,7 +60,7 @@
   },
   {
    "date": "17/12",
-   "nom": "Séance",
+   "nom": "Marseille Course à pied",
    "km": 7.3,
    "allure": "6:25",
    "fc": 160,
@@ -69,7 +69,7 @@
   },
   {
    "date": "14/12",
-   "nom": "Séance",
+   "nom": "Marseille Renfo",
    "km": 0.2,
    "allure": "—",
    "fc": 95,
@@ -78,7 +78,7 @@
   },
   {
    "date": "13/12",
-   "nom": "Séance",
+   "nom": "Sortie longue FC<150",
    "km": 14.2,
    "allure": "5:56",
    "fc": 145,
@@ -87,7 +87,7 @@
   },
   {
    "date": "08/12",
-   "nom": "Séance",
+   "nom": "Base",
    "km": 7.1,
    "allure": "6:19",
    "fc": 141,
@@ -96,7 +96,7 @@
   },
   {
    "date": "06/12",
-   "nom": "Séance",
+   "nom": "Lambesc Trail",
    "km": 15.2,
    "allure": "5:15",
    "fc": 150,
@@ -105,7 +105,7 @@
   },
   {
    "date": "05/12",
-   "nom": "Séance",
+   "nom": "Récupération",
    "km": 7.7,
    "allure": "6:12",
    "fc": 145,
@@ -114,7 +114,7 @@
   },
   {
    "date": "02/12",
-   "nom": "Séance",
+   "nom": "Base",
    "km": 5.8,
    "allure": "5:46",
    "fc": 141,
@@ -123,13 +123,13 @@
   }
  ],
  "recup": {
-  "vfc": 34,
+  "vfc": 25,
   "vfc_etat": "BALANCED",
-  "bb": 21,
+  "bb": 19,
   "rhr": 55,
-  "rhr_moy7": 51,
-  "sommeil": "6:58",
-  "sommeil_score": 72
+  "rhr_moy7": 52,
+  "sommeil": "4:25",
+  "sommeil_score": 35
  },
- "lecture": "Semaine du 21/12 (allégée Noël, 21 km / 450 m D+ visés) : 0 km couru à jeudi soir, il reste vendredi à dimanche pour en sauver l'essentiel. Semaine précédente : 12,5 km en 2 sorties, dont celle du 17/12 à 160 bpm de moyenne pour 6:25/km, 37 min en Z4-Z5 : bien trop dur pour un footing ; la sortie du 20/12 (4,9 km, 5:50/km, 134 bpm) est dans le cadre. Récupération moyenne : VFC 34 ms (moyenne 7 j 39, sous la zone 35-50), FC repos 55 contre 51 en moyenne, Body Battery 47 au réveil puis 21 à 18h25, sommeil 6h58 (score 72) : pas d'intensité tant que la VFC n'est pas remontée."
+ "lecture": "Semaine du 14 au 20/12 : 12,3 km et 268 m D+ en 2 sorties (7,3 km à 6:25/km, 4,9 km à 5:50/km), contre 21,3 km la semaine précédente ; rien depuis le 20. Séance du 17/12 trop dure : FC moyenne 160, 24 min en Z5 pour 6:25/km, loin de l'endurance Z2 122-136 ; celle du 20 est correcte (FC moy 134, 5:50/km). Récupération dégradée ce matin : sommeil 4h25 (score 35), VFC 25 ms sous la plage 35-50, Body Battery 19 (réveil 21), FC repos 55 contre 52 en moyenne 7 j : pas de séance intense aujourd'hui."
 }
