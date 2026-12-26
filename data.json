@@ -1,5 +1,5 @@
 {
- "maj": "25/12/2026 21:02",
+ "maj": "26/12/2026 21:02",
  "semaines": [
   {
    "sem": 0,
@@ -44,8 +44,8 @@
  ],
  "charge": {
   "s7": 114,
-  "s28": 479,
-  "ratio": 0.24
+  "s28": 428,
+  "ratio": 0.27
  },
  "vo2max": 48.0,
  "activites": [
@@ -123,13 +123,13 @@
   }
  ],
  "recup": {
-  "vfc": 25,
+  "vfc": 45,
   "vfc_etat": "BALANCED",
-  "bb": 19,
-  "rhr": 55,
-  "rhr_moy7": 52,
-  "sommeil": "4:25",
-  "sommeil_score": 35
+  "bb": 47,
+  "rhr": 48,
+  "rhr_moy7": 51,
+  "sommeil": "6:40",
+  "sommeil_score": 77
  },
- "lecture": "Semaine du 14 au 20/12 : 12,3 km et 268 m D+ en 2 sorties (7,3 km à 6:25/km, 4,9 km à 5:50/km), contre 21,3 km la semaine précédente ; rien depuis le 20. Séance du 17/12 trop dure : FC moyenne 160, 24 min en Z5 pour 6:25/km, loin de l'endurance Z2 122-136 ; celle du 20 est correcte (FC moy 134, 5:50/km). Récupération dégradée ce matin : sommeil 4h25 (score 35), VFC 25 ms sous la plage 35-50, Body Battery 19 (réveil 21), FC repos 55 contre 52 en moyenne 7 j : pas de séance intense aujourd'hui."
+ "lecture": "Semaine du 14 au 20 déc. : 12,2 km de course (7,3 km à 6:25/km, FC moy. 160 ; 4,9 km à 5:50/km, FC 134) pour 268 m D+, contre 21,3 km la semaine précédente ; aucune sortie depuis le 20 déc., le volume chute. Qualité inégale : le 17 déc. est trop dur pour de l'endurance (FC moy. 160, 24 min en Z5) et la sortie longue du 13 déc. (14,2 km, 5:56/km, FC 145) tourne en Z3 haut, pas en Z2 122-136. Récupération bonne : VFC 45 ms (moy. 7 j 39, plage 35-50), Body Battery 92 au réveil, FC repos 48 (moy. 7 j 51), sommeil 6h40 (score 77) : rien ne s'oppose à reprendre, en Z2 stricte."
 }
