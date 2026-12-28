@@ -1,5 +1,5 @@
 {
- "maj": "27/12/2026 21:02",
+ "maj": "28/12/2026 21:02",
  "semaines": [
   {
    "sem": 0,
@@ -39,6 +39,14 @@
    "dp": 0,
    "cible": 16,
    "cible_dp": 250,
+   "charge": 0
+  },
+  {
+   "sem": 5,
+   "km": 0,
+   "dp": 0,
+   "cible": 28,
+   "cible_dp": 400,
    "charge": 0
   }
  ],
@@ -123,13 +131,13 @@
   }
  ],
  "recup": {
-  "vfc": 45,
+  "vfc": 46,
   "vfc_etat": "BALANCED",
-  "bb": 47,
-  "rhr": 48,
-  "rhr_moy7": 51,
-  "sommeil": "6:40",
-  "sommeil_score": 77
+  "bb": 50,
+  "rhr": 55,
+  "rhr_moy7": 52,
+  "sommeil": "7:42",
+  "sommeil_score": 55
  },
- "lecture": "Semaine du 21 au 27 déc. : aucune sortie enregistrée depuis le 20/12 (4,93 km à 5:50/km, FC moy 134, D+ 103 m, entre Z2 et Z3). Semaine précédente (14-20/12) : 12,5 km de course seulement, dont le 17/12 à FC moy 160 sur 7,3 km à 6:25/km, trop intense pour de l'endurance (Z3 tempo dépassée). Récupération au vert : VFC 51 ms (moy. 7 j 39, équilibrée), FC repos 48 (moy. 7 j 51), sommeil 7h06 score 82, Body Battery 96 au réveil. Le frein est le volume, pas la fatigue."
+ "lecture": "Aucune sortie depuis le 20/12 (4,9 km à 5:50/km, 103 m D+, FC moy 134) : semaine du 22 au 28/12 à 0 km. Semaine du 15 au 21/12 : 12,3 km, 268 m D+, dont le 17/12 trop dur (7,3 km à 6:25/km, FC moy 160, 37 min en Z4-Z5 au lieu de Z2). Dernière vraie sortie longue le 13/12 : 14,2 km à 5:56/km, FC moy 145. Récupération : VFC 46 ms (moy. 7 j 40, équilibrée), Body Battery 65 au réveil, mais sommeil 55/100 et FC repos 55 contre 52 en moyenne ; reprendre en Z2 (122-136) avant de remonter le volume."
 }
