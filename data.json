@@ -1,5 +1,5 @@
 {
- "maj": "29/12/2026 10:41",
+ "maj": "29/12/2026 21:02",
  "semaines": [
   {
    "sem": 0,
@@ -133,11 +133,11 @@
  "recup": {
   "vfc": 39,
   "vfc_etat": "BALANCED",
-  "bb": 72,
+  "bb": 24,
   "rhr": 51,
   "rhr_moy7": 52,
   "sommeil": "5:46",
   "sommeil_score": 71
  },
- "lecture": "Reprise le 29/12 après neuf jours sans course : 5,3 km en 40 min à 7:33/km, FC 123 de moyenne, 140 de pointe. Légère tension au mollet, sans vraie douleur : pas de vitesse cette semaine. Jeudi 31/12, 30 min très faciles à plat si le mollet va bien au réveil. Le test de seuil passe au vendredi 15/01. Kiné si la tension est encore là dimanche 03/01."
+ "lecture": "Semaine en cours : 5,3 km à 7:33/km, 150 m D+, FC moyenne 123 (max 140), 37 min sur 40 en Z2 : séance de base propre, mais 5,3 km sur 30 prévus. Trou de 9 jours sans course (21 au 28/12 : 0 km pour 21 prévus), après une semaine du 14 au 20/12 à 12 km sur 30 : le volume cible n'est pas tenu depuis trois semaines. Récupération correcte : VFC 39 ms (moyenne 7 j 40, plage équilibrée 35-50), FC repos 51 (moy. 52), mais Body Battery 72 au réveil pour 5h46 de sommeil (score 71, coucher 2h13) : le sommeil est le point faible."
 }
