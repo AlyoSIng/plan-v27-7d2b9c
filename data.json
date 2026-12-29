@@ -1,5 +1,5 @@
 {
- "maj": "29/12/2026 10:31",
+ "maj": "29/12/2026 10:41",
  "semaines": [
   {
    "sem": 0,
@@ -45,8 +45,8 @@
    "sem": 5,
    "km": 5.3,
    "dp": 150,
-   "cible": 22,
-   "cible_dp": 150,
+   "cible": 16,
+   "cible_dp": 100,
    "charge": 57
   }
  ],
@@ -139,5 +139,5 @@
   "sommeil": "5:46",
   "sommeil_score": 71
  },
- "lecture": "Reprise le 29/12 après neuf jours sans course : 5,3 km en 40 min à 7:33/km, FC 123 de moyenne et 140 de pointe, sous le plafond de 142. Récupération correcte (VFC 39 ms, équilibrée ; FC repos 51 ; Body Battery 72), nuit courte de 5 h 46. Prochaine étape : jeudi 31/12, 40 min à plat avec 4×1 min rapides, seulement si le mollet est silencieux. Le test de seuil passe au vendredi 08/01."
+ "lecture": "Reprise le 29/12 après neuf jours sans course : 5,3 km en 40 min à 7:33/km, FC 123 de moyenne, 140 de pointe. Légère tension au mollet, sans vraie douleur : pas de vitesse cette semaine. Jeudi 31/12, 30 min très faciles à plat si le mollet va bien au réveil. Le test de seuil passe au vendredi 15/01. Kiné si la tension est encore là dimanche 03/01."
 }
