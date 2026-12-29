@@ -1,5 +1,5 @@
 {
- "maj": "28/12/2026 21:02",
+ "maj": "29/12/2026 10:31",
  "semaines": [
   {
    "sem": 0,
@@ -43,20 +43,29 @@
   },
   {
    "sem": 5,
-   "km": 0,
-   "dp": 0,
-   "cible": 28,
-   "cible_dp": 400,
-   "charge": 0
+   "km": 5.3,
+   "dp": 150,
+   "cible": 22,
+   "cible_dp": 150,
+   "charge": 57
   }
  ],
  "charge": {
-  "s7": 0,
-  "s28": 325,
-  "ratio": 0.0
+  "s7": 57,
+  "s28": 299,
+  "ratio": 0.19
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "29/12",
+   "nom": "Base",
+   "km": 5.3,
+   "allure": "7:33",
+   "fc": 123,
+   "fcmax": 140,
+   "dp": 150
+  },
   {
    "date": "20/12",
    "nom": "Marseille Course à pied",
@@ -119,25 +128,16 @@
    "fc": 145,
    "fcmax": 158,
    "dp": 147
-  },
-  {
-   "date": "02/12",
-   "nom": "Base",
-   "km": 5.8,
-   "allure": "5:46",
-   "fc": 141,
-   "fcmax": 152,
-   "dp": 161
   }
  ],
  "recup": {
-  "vfc": 46,
+  "vfc": 39,
   "vfc_etat": "BALANCED",
-  "bb": 50,
-  "rhr": 55,
+  "bb": 72,
+  "rhr": 51,
   "rhr_moy7": 52,
-  "sommeil": "7:42",
-  "sommeil_score": 55
+  "sommeil": "5:46",
+  "sommeil_score": 71
  },
- "lecture": "Aucune sortie depuis le 20/12 (4,9 km à 5:50/km, 103 m D+, FC moy 134) : semaine du 22 au 28/12 à 0 km. Semaine du 15 au 21/12 : 12,3 km, 268 m D+, dont le 17/12 trop dur (7,3 km à 6:25/km, FC moy 160, 37 min en Z4-Z5 au lieu de Z2). Dernière vraie sortie longue le 13/12 : 14,2 km à 5:56/km, FC moy 145. Récupération : VFC 46 ms (moy. 7 j 40, équilibrée), Body Battery 65 au réveil, mais sommeil 55/100 et FC repos 55 contre 52 en moyenne ; reprendre en Z2 (122-136) avant de remonter le volume."
+ "lecture": "Reprise le 29/12 après neuf jours sans course : 5,3 km en 40 min à 7:33/km, FC 123 de moyenne et 140 de pointe, sous le plafond de 142. Récupération correcte (VFC 39 ms, équilibrée ; FC repos 51 ; Body Battery 72), nuit courte de 5 h 46. Prochaine étape : jeudi 31/12, 40 min à plat avec 4×1 min rapides, seulement si le mollet est silencieux. Le test de seuil passe au vendredi 08/01."
 }
