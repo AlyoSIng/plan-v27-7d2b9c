@@ -1,5 +1,5 @@
 {
- "maj": "29/12/2026 21:02",
+ "maj": "30/12/2026 12:25",
  "semaines": [
   {
    "sem": 0,
@@ -47,16 +47,25 @@
    "dp": 150,
    "cible": 16,
    "cible_dp": 100,
-   "charge": 57
+   "charge": 78
   }
  ],
  "charge": {
-  "s7": 57,
-  "s28": 299,
-  "ratio": 0.19
+  "s7": 78,
+  "s28": 281,
+  "ratio": 0.28
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "30/12",
+   "nom": "Marche à pied",
+   "km": 6.9,
+   "allure": "9:37",
+   "fc": 111,
+   "fcmax": 128,
+   "dp": 117
+  },
   {
    "date": "29/12",
    "nom": "Base",
@@ -68,7 +77,7 @@
   },
   {
    "date": "20/12",
-   "nom": "Marseille Course à pied",
+   "nom": "Course à pied",
    "km": 4.9,
    "allure": "5:50",
    "fc": 134,
@@ -77,7 +86,7 @@
   },
   {
    "date": "17/12",
-   "nom": "Marseille Course à pied",
+   "nom": "Course à pied",
    "km": 7.3,
    "allure": "6:25",
    "fc": 160,
@@ -86,7 +95,7 @@
   },
   {
    "date": "14/12",
-   "nom": "Marseille Renfo",
+   "nom": "Renfo",
    "km": 0.2,
    "allure": "—",
    "fc": 95,
@@ -119,25 +128,16 @@
    "fc": 150,
    "fcmax": 164,
    "dp": 530
-  },
-  {
-   "date": "05/12",
-   "nom": "Récupération",
-   "km": 7.7,
-   "allure": "6:12",
-   "fc": 145,
-   "fcmax": 158,
-   "dp": 147
   }
  ],
  "recup": {
-  "vfc": 39,
+  "vfc": 33,
   "vfc_etat": "BALANCED",
-  "bb": 24,
-  "rhr": 51,
+  "bb": 51,
+  "rhr": 55,
   "rhr_moy7": 52,
-  "sommeil": "5:46",
-  "sommeil_score": 71
+  "sommeil": "6:57",
+  "sommeil_score": 75
  },
- "lecture": "Semaine en cours : 5,3 km à 7:33/km, 150 m D+, FC moyenne 123 (max 140), 37 min sur 40 en Z2 : séance de base propre, mais 5,3 km sur 30 prévus. Trou de 9 jours sans course (21 au 28/12 : 0 km pour 21 prévus), après une semaine du 14 au 20/12 à 12 km sur 30 : le volume cible n'est pas tenu depuis trois semaines. Récupération correcte : VFC 39 ms (moyenne 7 j 40, plage équilibrée 35-50), FC repos 51 (moy. 52), mais Body Battery 72 au réveil pour 5h46 de sommeil (score 71, coucher 2h13) : le sommeil est le point faible."
+ "lecture": "Mercredi : 6,9 km de marche à 9:37/km, FC 111 (max 128), sans passage couru. Ils comptent dans la charge, pas dans le volume de course (5,3 km sur 16 prévus). Récupération moyenne ce matin : VFC 33 ms, sous la plage 35-50, FC repos 55 (moyenne 52), sommeil 6h57 (score 75). Jeudi : 30 min très faciles sur le plat, seulement si le mollet est silencieux au réveil ; sinon repos."
 }
