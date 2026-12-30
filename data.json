@@ -1,5 +1,5 @@
 {
- "maj": "30/12/2026 12:25",
+ "maj": "30/12/2026 21:02",
  "semaines": [
   {
    "sem": 0,
@@ -47,16 +47,25 @@
    "dp": 150,
    "cible": 16,
    "cible_dp": 100,
-   "charge": 78
+   "charge": 110
   }
  ],
  "charge": {
-  "s7": 78,
-  "s28": 281,
-  "ratio": 0.28
+  "s7": 110,
+  "s28": 289,
+  "ratio": 0.38
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "30/12",
+   "nom": "Marche à pied",
+   "km": 7.0,
+   "allure": "9:37",
+   "fc": 109,
+   "fcmax": 136,
+   "dp": 145
+  },
   {
    "date": "30/12",
    "nom": "Marche à pied",
@@ -119,25 +128,16 @@
    "fc": 141,
    "fcmax": 152,
    "dp": 195
-  },
-  {
-   "date": "06/12",
-   "nom": "Lambesc Trail",
-   "km": 15.2,
-   "allure": "5:15",
-   "fc": 150,
-   "fcmax": 164,
-   "dp": 530
   }
  ],
  "recup": {
   "vfc": 33,
   "vfc_etat": "BALANCED",
-  "bb": 51,
+  "bb": 27,
   "rhr": 55,
   "rhr_moy7": 52,
   "sommeil": "6:57",
   "sommeil_score": 75
  },
- "lecture": "Mercredi : 6,9 km de marche à 9:37/km, FC 111 (max 128), sans passage couru. Ils comptent dans la charge, pas dans le volume de course (5,3 km sur 16 prévus). Récupération moyenne ce matin : VFC 33 ms, sous la plage 35-50, FC repos 55 (moyenne 52), sommeil 6h57 (score 75). Jeudi : 30 min très faciles sur le plat, seulement si le mollet est silencieux au réveil ; sinon repos."
+ "lecture": "Semaine en cours (depuis lundi 28/12) : une seule sortie course, 5,3 km à 7:33/km, FC moy 123 (Z2 tenue, 37 min sur 40), 150 m D+, plus deux marches de 7 km (≈14 km, 262 m D+, FC 109-111). Volume course très inférieur aux 7-15 km des semaines précédentes, mais séance propre. Dernière séance qualité le 20/12 (4,9 km à 5:50, 6 min en Z4-Z5) ; dernière sortie longue le 13/12 (14,2 km à 5:56, FC 145, 279 m D+). Récupération moyenne : VFC 33 ms (sous la plage 35-50, moyenne 7 j 38), FC repos 55 contre 52 en moyenne 7 j, sommeil 6h57 (score 75), Body Battery 51 au réveil puis 27 à 15h37 : pas de charge dure aujourd'hui."
 }
