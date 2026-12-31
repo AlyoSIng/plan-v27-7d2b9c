@@ -1,5 +1,5 @@
 {
- "maj": "30/12/2026 21:02",
+ "maj": "31/12/2026 12:41",
  "semaines": [
   {
    "sem": 0,
@@ -43,20 +43,38 @@
   },
   {
    "sem": 5,
-   "km": 5.3,
-   "dp": 150,
-   "cible": 16,
-   "cible_dp": 100,
-   "charge": 110
+   "km": 15.3,
+   "dp": 505,
+   "cible": 20,
+   "cible_dp": 355,
+   "charge": 356
   }
  ],
  "charge": {
-  "s7": 110,
-  "s28": 289,
-  "ratio": 0.38
+  "s7": 356,
+  "s28": 350,
+  "ratio": 1.02
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "31/12",
+   "nom": "Marche à pied",
+   "km": 1.8,
+   "allure": "9:18",
+   "fc": 133,
+   "fcmax": 142,
+   "dp": 28
+  },
+  {
+   "date": "31/12",
+   "nom": "Base",
+   "km": 10.0,
+   "allure": "6:15",
+   "fc": 153,
+   "fcmax": 176,
+   "dp": 355
+  },
   {
    "date": "30/12",
    "nom": "Marche à pied",
@@ -110,34 +128,16 @@
    "fc": 95,
    "fcmax": 120,
    "dp": 74
-  },
-  {
-   "date": "13/12",
-   "nom": "Sortie longue FC<150",
-   "km": 14.2,
-   "allure": "5:56",
-   "fc": 145,
-   "fcmax": 155,
-   "dp": 279
-  },
-  {
-   "date": "08/12",
-   "nom": "Base",
-   "km": 7.1,
-   "allure": "6:19",
-   "fc": 141,
-   "fcmax": 152,
-   "dp": 195
   }
  ],
  "recup": {
-  "vfc": 33,
+  "vfc": 36,
   "vfc_etat": "BALANCED",
-  "bb": 27,
-  "rhr": 55,
-  "rhr_moy7": 52,
-  "sommeil": "6:57",
-  "sommeil_score": 75
+  "bb": 30,
+  "rhr": 54,
+  "rhr_moy7": 51,
+  "sommeil": "6:09",
+  "sommeil_score": 54
  },
- "lecture": "Semaine en cours (depuis lundi 28/12) : une seule sortie course, 5,3 km à 7:33/km, FC moy 123 (Z2 tenue, 37 min sur 40), 150 m D+, plus deux marches de 7 km (≈14 km, 262 m D+, FC 109-111). Volume course très inférieur aux 7-15 km des semaines précédentes, mais séance propre. Dernière séance qualité le 20/12 (4,9 km à 5:50, 6 min en Z4-Z5) ; dernière sortie longue le 13/12 (14,2 km à 5:56, FC 145, 279 m D+). Récupération moyenne : VFC 33 ms (sous la plage 35-50, moyenne 7 j 38), FC repos 55 contre 52 en moyenne 7 j, sommeil 6h57 (score 75), Body Battery 51 au réveil puis 27 à 15h37 : pas de charge dure aujourd'hui."
+ "lecture": "Jeudi 31/12 : 10 km en 1h02, 355 m D+, FC 153 de moyenne et 176 de pointe, au lieu de 30 min à plat sous 135. Petite sensibilité au mollet, sans douleur. Récupération basse avant la sortie : sommeil 6h09 (score 54), Body Battery 45 au réveil. Repos vendredi et samedi ; dimanche, 30 min à plat seulement si le mollet ne se fait plus sentir."
 }
