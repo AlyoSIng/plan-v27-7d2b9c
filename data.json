@@ -1,5 +1,5 @@
 {
- "maj": "31/12/2026 12:41",
+ "maj": "01/01/2027 12:00",
  "semaines": [
   {
    "sem": 0,
@@ -133,11 +133,11 @@
  "recup": {
   "vfc": 36,
   "vfc_etat": "BALANCED",
-  "bb": 30,
-  "rhr": 54,
-  "rhr_moy7": 51,
-  "sommeil": "6:09",
-  "sommeil_score": 54
+  "bb": 19,
+  "rhr": 55,
+  "rhr_moy7": 52,
+  "sommeil": "6:00",
+  "sommeil_score": 69
  },
- "lecture": "Jeudi 31/12 : 10 km en 1h02, 355 m D+, FC 153 de moyenne et 176 de pointe, au lieu de 30 min à plat sous 135. Petite sensibilité au mollet, sans douleur. Récupération basse avant la sortie : sommeil 6h09 (score 54), Body Battery 45 au réveil. Repos vendredi et samedi ; dimanche, 30 min à plat seulement si le mollet ne se fait plus sentir."
+ "lecture": "Semaine du 28/12 : 15,3 km de course (29/12 : 5,3 km à 7:33, FC 123 ; 31/12 : 10,0 km à 6:15, 355 m D+, FC 153 à la ceinture-équivalent) contre 26 km prévus, plus 15,7 km de marche. Le 31/12 dépasse le prévu : 43 min en Z4-Z5 sur 62 min, charge 222, alors que la consigne était endurance Z2 (122-136) sans intensité après la contracture. Récupération correcte mais juste : VFC 36 ms (moyenne 7 j 41, plage 35-50), FC repos 55 contre 52 en moyenne, Body Battery 19 au réveil, sommeil 6 h (score 69). Repos vendredi et samedi, mollet à surveiller."
 }
