@@ -1,5 +1,5 @@
 {
- "maj": "01/01/2027 12:00",
+ "maj": "01/01/2027 21:02",
  "semaines": [
   {
    "sem": 0,
@@ -47,16 +47,25 @@
    "dp": 505,
    "cible": 20,
    "cible_dp": 355,
-   "charge": 356
+   "charge": 367
   }
  ],
  "charge": {
-  "s7": 356,
-  "s28": 350,
-  "ratio": 1.02
+  "s7": 367,
+  "s28": 353,
+  "ratio": 1.04
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "01/01",
+   "nom": "Marche à pied",
+   "km": 5.6,
+   "allure": "15:48",
+   "fc": 86,
+   "fcmax": 127,
+   "dp": 181
+  },
   {
    "date": "31/12",
    "nom": "Marche à pied",
@@ -119,25 +128,16 @@
    "fc": 160,
    "fcmax": 182,
    "dp": 165
-  },
-  {
-   "date": "14/12",
-   "nom": "Renfo",
-   "km": 0.2,
-   "allure": "—",
-   "fc": 95,
-   "fcmax": 120,
-   "dp": 74
   }
  ],
  "recup": {
   "vfc": 36,
   "vfc_etat": "BALANCED",
-  "bb": 19,
+  "bb": 17,
   "rhr": 55,
   "rhr_moy7": 52,
   "sommeil": "6:00",
   "sommeil_score": 69
  },
- "lecture": "Semaine du 28/12 : 15,3 km de course (29/12 : 5,3 km à 7:33, FC 123 ; 31/12 : 10,0 km à 6:15, 355 m D+, FC 153 à la ceinture-équivalent) contre 26 km prévus, plus 15,7 km de marche. Le 31/12 dépasse le prévu : 43 min en Z4-Z5 sur 62 min, charge 222, alors que la consigne était endurance Z2 (122-136) sans intensité après la contracture. Récupération correcte mais juste : VFC 36 ms (moyenne 7 j 41, plage 35-50), FC repos 55 contre 52 en moyenne, Body Battery 19 au réveil, sommeil 6 h (score 69). Repos vendredi et samedi, mollet à surveiller."
+ "lecture": "Semaine du 28/12 : 15,3 km courus sur 30 prévus (51 %), D+ 505 m sur 750, deux sorties seulement (5,3 km à 7:33/km FC 123 en Z2 propre ; 10 km trail à 6:15/km, FC moy 153 soit Z3 haut, 43 min en Z4-Z5 : ce n'était pas une sortie de base). Pas de course du 21 au 27/12, le volume reste sous la cible. Récupération moyenne : VFC 36 ms la nuit dernière (moyenne 7 j 41, équilibré), sommeil 6 h (score 69), Body Battery 30 au réveil puis 17, FC repos 55 contre 52 en moyenne sur 7 j : à surveiller avant la prochaine séance qualité."
 }
