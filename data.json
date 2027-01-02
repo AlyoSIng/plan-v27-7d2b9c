@@ -1,5 +1,5 @@
 {
- "maj": "01/01/2027 21:02",
+ "maj": "02/01/2027 19:58",
  "semaines": [
   {
    "sem": 0,
@@ -43,20 +43,47 @@
   },
   {
    "sem": 5,
-   "km": 15.3,
-   "dp": 505,
-   "cible": 20,
-   "cible_dp": 355,
-   "charge": 367
+   "km": 16.7,
+   "dp": 647,
+   "cible": 17,
+   "cible_dp": 500,
+   "charge": 500
   }
  ],
  "charge": {
-  "s7": 367,
-  "s28": 353,
-  "ratio": 1.04
+  "s7": 500,
+  "s28": 356,
+  "ratio": 1.4
  },
  "vo2max": 48.0,
  "activites": [
+  {
+   "date": "02/01",
+   "nom": "Cyclisme",
+   "km": 10.0,
+   "allure": "—",
+   "fc": 132,
+   "fcmax": 165,
+   "dp": 221
+  },
+  {
+   "date": "02/01",
+   "nom": "Base",
+   "km": 1.4,
+   "allure": "8:59",
+   "fc": 130,
+   "fcmax": 155,
+   "dp": 142
+  },
+  {
+   "date": "02/01",
+   "nom": "Cyclisme",
+   "km": 3.1,
+   "allure": "—",
+   "fc": 116,
+   "fcmax": 142,
+   "dp": 42
+  },
   {
    "date": "01/01",
    "nom": "Marche à pied",
@@ -101,43 +128,16 @@
    "fc": 111,
    "fcmax": 128,
    "dp": 117
-  },
-  {
-   "date": "29/12",
-   "nom": "Base",
-   "km": 5.3,
-   "allure": "7:33",
-   "fc": 123,
-   "fcmax": 140,
-   "dp": 150
-  },
-  {
-   "date": "20/12",
-   "nom": "Course à pied",
-   "km": 4.9,
-   "allure": "5:50",
-   "fc": 134,
-   "fcmax": 173,
-   "dp": 103
-  },
-  {
-   "date": "17/12",
-   "nom": "Course à pied",
-   "km": 7.3,
-   "allure": "6:25",
-   "fc": 160,
-   "fcmax": 182,
-   "dp": 165
   }
  ],
  "recup": {
-  "vfc": 36,
+  "vfc": 35,
   "vfc_etat": "BALANCED",
-  "bb": 17,
-  "rhr": 55,
-  "rhr_moy7": 52,
-  "sommeil": "6:00",
-  "sommeil_score": 69
+  "bb": 27,
+  "rhr": 54,
+  "rhr_moy7": 53,
+  "sommeil": "8:31",
+  "sommeil_score": 78
  },
- "lecture": "Semaine du 28/12 : 15,3 km courus sur 30 prévus (51 %), D+ 505 m sur 750, deux sorties seulement (5,3 km à 7:33/km FC 123 en Z2 propre ; 10 km trail à 6:15/km, FC moy 153 soit Z3 haut, 43 min en Z4-Z5 : ce n'était pas une sortie de base). Pas de course du 21 au 27/12, le volume reste sous la cible. Récupération moyenne : VFC 36 ms la nuit dernière (moyenne 7 j 41, équilibré), sommeil 6 h (score 69), Body Battery 30 au réveil puis 17, FC repos 55 contre 52 en moyenne sur 7 j : à surveiller avant la prochaine séance qualité."
+ "lecture": "Samedi 02/01, jour de repos au plan : 13,1 km de vélo en deux fois (D+ 263 m) et 1,35 km de trail (D+ 142 m, FC moyenne 130), descente courue. Aucune gêne au mollet le soir. Semaine du 28/12 : 16,7 km courus en trois sorties. Récupération correcte : sommeil 8 h 31 (score 78), VFC 35 ms en bas de la fourchette 35-50, Body Battery 27 à 17 h 22, FC repos 54 contre 53 en moyenne sur 7 jours. Dimanche : repos ou marche tranquille à plat. Reprise mardi 05/01, 40 min faciles à plat sous 142, si le mollet est toujours sans gêne au réveil."
 }
